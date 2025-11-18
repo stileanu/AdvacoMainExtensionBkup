@@ -1,0 +1,787 @@
+codeunit 50148 UtilLib
+{
+    /* Coordinates library functions
+
+        FCC Format:         36-04-52.0 N,       115-08-10.0 W
+        Standard format:    36° 04' 52.0" N,    115° 08' 10.0" W
+
+        strDMS>Dec(strCoord: Text): Decimal
+            Converts Standard format (d° m' s" Q) to decimal values;
+
+            strCoord    - coordinates text in format DDD MM SS.SS [N|S|E|W];
+            retValue    - Decimal value for the coordinate.
+
+        setSep(sepVal: Text[1])
+            set the string separator for coordinates string, between degree, minute, second values;
+    
+        decCoord>DMS(var strCoord: Text; var deg: Decimal; var mnt: Decimal; var sec: Decimal; var sign: Integer)
+            Extract numeric values for degrees, minutes and seconds from a formatted coordinates string 
+            Separator is set from sepVal variable
+
+            strCoord - coordinates text in format DDD MM SS.SS [N|S|E|W];
+            deg      - degrees value
+            mnt     - minutes value
+            sec      - seconds (decimal) value
+            sign     - value sign (+1/-1)
+
+        decCoordSign(quadr: Text[1]): Integer
+            Returns the sign for decimal coordinates based on quadrant value (N|S|E|W)
+
+            quadr    - quadrant value (text) [N|S|E|W]
+
+            retValue- +/-1 multiplier
+
+        decCoord>Decimal(deg: Decimal; mnt: Decimal; sec: Decimal; qdr: Text[1]): Decimal
+            Returns the decimal value for DMS coordinate defined by deg, mnt, sec, qdr
+
+            deg      - degrees value
+            mnt     - minutes value
+            sec      - seconds value
+            qdr      - quadrant value (text) [N|S|E|W]
+
+            retValue- Decimal value for the coordinate.
+
+        procedure "coordText<DMS"(var deg: Decimal; var mnt: Decimal; var sec: Decimal; lqdr: Text) txtCoord: Text
+            Format and return string in DMS format 
+
+            deg      - decimal containing degrees value
+            mnt      - decimal containing minutes value
+            sec      - decimal containing seconds value
+            lqdr     - text containing quadrant value (NS or EW)
+
+            txtCoord - formatted string
+
+        coordValidForm(tValue: Text; latLong: Boolean) fCoord: Text
+            Validate and format tValue string as DMS correct format. Used in coordinates fields in DB
+
+            tValue   - string to be formatted
+            latLong  - Latitude/Longitude indicator. true = latitude value, false longitude
+
+            fCoord   - formatted string
+
+        calc_distance(lat1: Decimal; long1: Decimal; lat2: Decimal; long2: Decimal) distance: Decimal
+            Returns distance (in miles?) between two coordinates (lat1, long1) & (lat2,long2)
+
+            lat1     - first point latitude (in decimal format)
+            long1    - first point longitude (in decimal format) 
+            lat2     - second point latitude (in decimal format)
+            long2    - second point longitude (in decimal format) 
+
+            retValue- calculated distance (in miles?)  
+
+
+        Local procedures
+        getToken(var textVal: Text; sep: Text[1]) token: Text
+            Get tokens from String coordinates representing degrees, minutes, seconds. textVal vaiable is modified.
+
+            textVal  - initial text string
+            sep      - values separator (default is blnak)
+
+            retValue- text token containng next value. textVal is truncated with token value.
+
+    */
+
+
+    trigger OnRun()
+    var
+        /*
+        strCoordinate: Text;
+        strCoordinate2: Text;
+        strCoordinate3: Text;
+        strResult: Text;
+        svStrCoord: Text;
+        strDeg: Decimal;
+        strMin: Decimal;
+        strSec: Decimal;
+        strQuadr: Text;
+        decCoord: Decimal;
+        intSign: Integer;
+        */
+        Lat1: Decimal;
+        Long1: Decimal;
+        Lat2: Decimal;
+        Long2: Decimal;
+        dist: Decimal;
+
+
+    begin
+        /*
+        Lat1 := 44.442777777777;
+        Long1 := -113.773055555556;
+        Lat2 := 41.535;
+        Long2 := -93.660555555556;
+
+        dist := calc_dist_Haversine(Lat1, Long1, Lat2, Long2);
+        Message('Distance calculates is: %1', dist);
+        */
+        /*
+        //setSep(' ');
+        strCoordinate := '15° 58'' 47.5" W';
+        strCoordinate2 := '39° 34 9.6 N"';
+        strCoordinate3 := '156 33 8.7 w';
+        //Message('Original Coordinate = %1', strCoordinate);
+
+        strCoordinate := '9.4';
+        strCoordinate2 := Format(strCoordinate, 4, '<Filler Character,0>');
+
+        Message('Formatted String - %1', strCoordinate2);
+
+
+        //"decCoord>DMS"(strCoordinate, strDeg, strMin, strSec, intSign);
+        //Message('Degrees: %1; Minutes: %2; Seconds: %3; Quadrant: %4', strDeg, strMin, strSec, tQuadr);
+
+        //tQuadr := setQdr(strCoordinate);
+        //decCoord := "decCoord>Decimal"(strDeg, strMin, strSec, tQuadr);
+        //Message('Coordinates - Decimal Degrees: %1', decCoord);
+        //"decDecCoord>DMS"(decCoord, strDeg, strMin, strSec, intSign);
+
+        //coordTestForm(strCoordinate, true);
+        /*
+                strResult := coordValdReForm(strCoordinate, false);
+                Message('Formatted Coordinates - %1', strResult);
+
+                strResult := coordValdReForm(strCoordinate2, true);
+                Message('Formatted Coordinates - %1', strResult);
+
+                strResult := coordValdReForm(strCoordinate3, false);
+                Message('Formatted Coordinates - %1', strResult);
+
+                //strCoordinate := "formText<DMS"(strCoordinate);
+                //Message('Formatted Coordinates - %1', strCoordinate);
+
+                //Message(Format(12.332, 4, '<Precision,1><Integer,2><Filler Character,0><Decimals,2>'));
+                //Message(Format(9.37, 4, '<Precision,1><Integer,2><Filler Character,0><Decimals,2>'));
+                //Message(Format(12.3374, 4, '<Integer><Decimals><Filler Character,0><Precision,1>'));
+                //Message(Format(12.36743, 4, '<Integer><Decimals><Filler Character,0><Precision,1>'));
+
+                strResult := coordValidForm(strCoordinate, false);
+                //strResult := coordValidForm(strCoordinate, false);
+                Message('Formatted Coordinates - %1', strResult);
+                strResult := coordValidForm(strCoordinate2, true);
+                Message('Formatted Coordinates - %1', strResult);
+                strResult := coordValidForm(strCoordinate3, false);
+                Message('Formatted Coordinates - %1', strResult);
+                */
+    end;
+
+    var
+        degSym: Label '°';
+        minSym: Label '''';
+        secSym: Label '"';
+        sep: Text;
+        tQuadr: Text;
+        errMsg001: Label 'Wrong degree value %1';
+        errMsg002: Label 'Wrong minutes number %1';
+        errMsg003: Label 'Wrong seconds number %1';
+        errMsg004: Label 'Invalid separator "%1"';
+        errMsg005: Label 'Latitude degrees must be in 0..90';
+        errMsg006: Label 'Longitude degrees must be in 0..180';
+        errMsg100: Label 'Invalid Latitude value.';
+        errMsg101: Label 'Invalid Longitude value.';
+        errMsg102: Label 'Invalid Cordinate: cannot be empty';
+
+    procedure "strDMS>Dec"(strCoord: Text): Decimal
+    var
+        deg: Decimal;
+        mnt: Decimal;
+        sec: Decimal;
+        dCoord: Decimal;
+        sign: Integer;
+        qdr: Text[1];
+
+    begin
+        // ckean symbols
+        strCoord := cleanCoord(strCoord);
+        // call conversion to decimal values function
+        "decCoord>DMS"(strCoord, deg, mnt, sec, sign);
+        // call Decimal coord calculation function
+        qdr := CopyStr(strCoord, StrLen(strCoord), 1);
+        dCoord := "decCoord>Decimal"(deg, mnt, sec, qdr);
+        exit(dCoord);
+
+    end;
+
+    procedure setSep(sepVal: Text[1])
+    begin
+        sep := sepVal;
+    end;
+
+    procedure "decCoord>DMS"(strCoord: Text; var deg: Decimal; var mnt: Decimal; var sec: Decimal; var sign: Integer)
+    /*
+        Extract numeric values for degrees, minutes and seconds from a formatted coordinates string 
+        Separator is set from sepVal variable
+
+        strCoord - coordinates text in format DDD MM SS.SS [N|S|E|W];
+        deg      - degrees value
+        mnt     - minutes value
+        sec      - seconds (decimal) value
+        sign     - value sign (+1/-1)
+    */
+    var
+        token: Text;
+        lstrCoord: Text;
+    begin
+        lstrCoord := strCoord;
+        // set separator
+        if sep = '' then
+            sep := ' ';
+        // clean string
+        lstrCoord := cleanCoord(lstrCoord);
+        // validate string
+        if StrPos(lstrCoord, sep) = 0 then
+            Error(errMsg004, sep);
+        token := getToken(lstrCoord, sep);
+        if not Evaluate(deg, token) then
+            Error(errMsg001, token, sep);
+        // validate latitude (in 0..90)
+        if (deg > 90) and (strCoord.Substring(StrLen(lstrCoord)) in ['N', 'S']) then
+            Error(errMsg005);
+        // validate longitude (in 0..180)
+        if (deg > 180) then
+            Error(errMsg006);
+        token := getToken(lstrCoord, sep);
+        if not Evaluate(mnt, token) then
+            Error(errMsg002, token);
+        token := getToken(lstrCoord, sep);
+        if not Evaluate(sec, token) then
+            Error(errMsg003, token);
+        sign := decCoordSign(lstrCoord);
+        strCoord := lstrCoord;
+        tQuadr := lstrCoord;
+
+    end;
+
+    procedure decCoordSign(quadr: Text[1]): Integer
+    begin
+        // returns zero if error
+        case quadr of
+            'S', 's', 'W', 'w':
+                exit(-1);
+            'N', 'n', 'E', 'e':
+                exit(1);
+            else
+                exit(0);
+        end;
+    end;
+
+    procedure "decCoord>Decimal"(deg: Decimal; mnt: Decimal; sec: Decimal; qdr: Text[1]): Decimal
+    begin
+        // returns decimal degrees format
+        exit(decCoordSign(qdr) * (deg + (mnt / 60) + (sec / 3600)));
+    end;
+
+    procedure "formText<DMS"(tValue: Text) tCoord: Text
+    var
+        lText: Text;
+        ldeg: Decimal;
+        lmnt: Decimal;
+        lsec: Decimal;
+        lsign: Integer;
+    //lqdr: Text;
+    begin
+        // clean string
+        lText := tValue;
+        tQuadr := setQdr(lText);
+        // get values
+        "decCoord>DMS"(lText, ldeg, lmnt, lsec, lsign);
+        // format string
+        //tCoord := Format(ldeg) + degSym + ' ' + Format(lmnt) + minSym + ' ' +
+        //    Format(lsec, 4, '<Precision,1><Integer,2><Filler Character,0><Decimals,2>') + secSym + ' ' + UpperCase(tQuadr);
+        tCoord := "coordText<DMS"(ldeg, lmnt, lsec, tQuadr);
+    end;
+
+    procedure "formText<Txt"(tValue: Text) tCoord: Text
+    var
+        lText: Text;
+        ldeg: Decimal;
+        lmnt: Decimal;
+        lsec: Decimal;
+        lsign: Integer;
+    //lqdr: Text;
+    begin
+        // clean string
+        lText := tValue;
+        lText := cleanCoord(lText);
+        tQuadr := setQdr(lText);
+        // get values
+        //"decCoord>DMS"(lText, ldeg, lmnt, lsec, lsign);
+        // format string
+        //tCoord := Format(ldeg) + degSym + ' ' + Format(lmnt) + minSym + ' ' +
+        //    Format(lsec, 4, '<Precision,1><Integer,2><Filler Character,0><Decimals,2>') + secSym + ' ' + UpperCase(tQuadr);
+        tCoord := "coordText<Txt"(lText);
+    end;
+
+    procedure "coordText<DMS"(var deg: Decimal; var mnt: Decimal; var sec: Decimal; lqdr: Text) txtCoord: Text
+    /*
+        Format and return string in DMS format 
+
+        deg      - decimal containing degrees value
+        mnt      - decimal containing minutes value
+        sec      - decimal containing seconds value
+        lqdr     - text containing quadrant value (NS or EW)
+
+        txtCoord - formatted string
+
+    */
+    begin
+        txtCoord := Format(deg) + degSym + ' ' + Format(mnt, 2, '<Integer,2><Filler Character,0>') + minSym + ' ' +
+            Format(sec, 4, '<Precision,1><Integer,2><Filler Character,0><Decimals,2>') + secSym + ' ' + UpperCase(lqdr);
+    end;
+
+    procedure "coordText<Txt"(var coordTex: Text) txtCoord: Text
+    /*
+        Format and return string in DMS format 
+
+        coordText- text string repersenting coordinates w/o symbols
+
+        txtCoord - formatted string
+
+    */
+    var
+        lCoord: Text;
+        //lToken: Text;
+        blank: label ' ';
+        lForm: Text;
+        dMin: Decimal;
+        dSec: Decimal;
+
+    begin
+        lCoord := coordTex;
+        lForm := getToken(lCoord, blank);   // degrees
+        txtCoord := lForm + degSym + blank;
+        //Evaluate(dSec, lForm);
+        //txtCoord := Format(dSec, 4, '<Precision,1><Integer,2><Filler Character,0><Decimals,2>');
+        //make minutes figure 2 chars with 0 fill character 
+        //txtCoord += getToken(lCoord, blank) + minSym + blank;
+        lForm := getToken(lCoord, blank);  // minutes
+        Evaluate(dMin, lForm);
+        txtCoord += Format(dMin, 2, '<Integer,2><Filler Character,0>') + minSym + blank;
+        lForm := getToken(lCoord, blank);  // seconds
+        Evaluate(dSec, lForm);
+        txtCoord += Format(dSec, 4, '<Precision,1><Integer,2><Filler Character,0><Decimals,2>');
+        txtCoord += secSym + blank + UpperCase(lCoord);
+
+        //txtCoord := getToken(lCoord, blank) + degSym + blank + getToken(lCoord, blank) + minSym + blank +
+        //    Format(getToken(lCoord, blank), 4, '<Precision,1><Integer,2><Filler Character,0><Decimals,2>') + secSym + blank + UpperCase(lCoord);
+    end;
+
+    procedure "decDecCoord>DMS"(decValue: Decimal; var deg: Decimal; var mnt: Decimal; var sec: Decimal; var sign: Integer)
+    begin
+        /*
+            Function Convert_Degree(Decimal_Deg) As Variant
+                With Application
+                    'Set degree to Integer of Argument Passed
+                    Degrees = Int(Decimal_Deg)
+                    'Set minutes to 60 times the number to the right
+                    'of the decimal for the variable Decimal_Deg
+                    Minutes = (Decimal_Deg - Degrees) * 60
+                    'Set seconds to 60 times the number to the right of the
+                    'decimal for the variable Minute
+                    Seconds = Format(((Minutes - Int(Minutes)) * 60), "0")
+                    'Returns the Result of degree conversion
+                    '(for example, 10.46 = 10~ 27  ' 36")
+                    Convert_Degree = " " & Degrees & "° " & Int(Minutes) & " ' " & Seconds + Chr(34)
+                End With
+            End Function        
+        */
+        deg := Round(decValue, 1, '<');
+        mnt := Round((decValue - deg) * 60, 1, '<');
+        sec := Round(((decValue - deg) * 60 - mnt) * 60, 0.1, '=');
+        sign := 1;
+        if decValue < 0 then sign := -1;
+    end;
+
+    procedure coordValidForm(tValue: Text; latLong: Boolean) fCoord: Text
+    /*
+    Validate and format tValue string as DMS correct format. Used in coordinates fields in DB
+
+        tValue   - string to be formatted
+        latLong  - Latitude/Longitude indicator. true = latitude value, false longitude
+
+        fCoord   - formatted string
+    */
+    begin
+        fCoord := '';
+        if latLong then begin
+            if not validLatitude(tValue) then
+                Error(errMsg100);
+        end else
+            if not validLongitude(tValue) then
+                Error(errMsg101);
+
+        fCoord := "formText<DMS"(tValue);
+    end;
+
+    procedure coordValdReForm(tValue: Text; latLong: Boolean) fCoord: Text
+    /*
+    Validate and format tValue string as DMS correct format. No decimal coversion takes place. (quicker?)
+    Used in coordinates fields in DB
+
+        tValue   - string to be formatted
+        latLong  - Latitude/Longitude indicator. true = latitude value, false longitude
+
+        fCoord   - formatted string
+    */
+    begin
+        // Correction code. To be commented out
+        //lCoord := coordTex;
+        //if StrPos(tValue, degSym) = 5 then
+        //    fCoord := CopyStr(tValue, 3)
+        //else
+        //    fCoord := CopyStr(tValue, 4);
+        //if StrPos(tValue, degSym) = 0 then
+        //    tValue := '0' + tValue;
+
+        fCoord := '';
+        if tValue = '' then
+            Error(errMsg102);
+        if latLong then begin
+            if not validLatitude(tValue) then
+                Error(errMsg100);
+        end else
+            if not validLongitude(tValue) then
+                Error(errMsg101);
+        ///       
+        fCoord := "formText<Txt"(tValue);
+
+    end;
+
+    procedure calc_dist_Haversine(lat1: Decimal; long1: Decimal; lat2: Decimal; long2: Decimal; UOMCode: enum UOMDist) distance: Decimal
+    /*
+        Calculate, using Haversine formula, the distance in feet of the shortest line across the surface of the earth that joins the two locations 
+        represented by coordinates (lat1, long1) and (lat2, long2)
+
+        See formula at <https://en.wikipedia.org/wiki/Haversine_formula>
+    */
+    var
+        dLat: Decimal;
+        dLong: Decimal;
+        rLat1: Decimal;
+        rLong1: Decimal;
+        rLat2: Decimal;
+        rLong2: Decimal;
+        mathLib: Codeunit MathLib;
+        EarthRadius: Decimal;
+
+    begin
+        //
+        // to get the result in a specifc unit, set Earth radius in that unit.
+        // EarthRadius can be set in Km, nautical miles, feet or terestrial miles
+        // terestrial miles:    3959.0
+        // kilometers:          6371.0
+        // nautical miles:      3440.0647948164
+        // feet:                20925679.933333
+        //
+
+        // Set Radius unit after UOMCode
+        case UOMCode of
+            UOMCode::Mile:
+                EarthRadius := 3959.0;
+            UOMCode::Kilometers:
+                EarthRadius := 6371.0;
+            UOMCode::"Nautical Mile":
+                EarthRadius := 3440.0647948164;
+            UOMCode::Foot:
+                EarthRadius := 20925679.933333;
+            else
+                EarthRadius := 0.0;
+        end;
+
+        //
+        rLat1 := mathLib."Grad>Rad"(lat1);
+        rLong1 := mathLib."Grad>Rad"(long1);
+        rLat2 := mathLib."Grad>Rad"(lat2);
+        rLong2 := mathLib."Grad>Rad"(long2);
+        dLat := rLat2 - rLat1;
+        dLong := rLong2 - rLong1;
+
+        distance := Power(mathLib.sin(dLat / 2), 2) + mathLib.cos(rLat1) * mathLib.cos(rLat2) * Power(mathLib.sin(dLong / 2), 2);
+        distance := 2 * mathLib.arcSin(Power(distance, 0.5));
+        distance := EarthRadius * distance;
+
+    end;
+
+    procedure calc_distance_feet(lat1: Decimal; long1: Decimal; lat2: Decimal; long2: Decimal) distance: Decimal
+    /*
+        Calculate the distance in feet of the shortest line across the surface of the earth that joins the two locations 
+        represented by GPS coordinates (lat1, long1) and (lat2, long2)
+
+        distance := 131332796.6 x (ArcCos{Cos[a1]xCos[b1]xCos[a2]xCos[b2] + Cos[a1]xSin[b1]xCos[a2]xSin[b2] + Sin[a1]xSin[a2]}/360)
+    */
+    var
+        mathLib: Codeunit MathLib;
+        expr1: Decimal;
+        expr2: Decimal;
+        expr3: Decimal;
+        const1: Decimal;
+
+    begin
+        const1 := 131332796.6;
+        expr1 := mathLib.cos(mathLib."Grad>Rad"(lat1)) * mathLib.cos(mathLib."Grad>Rad"(long1)) *
+                 mathLib.cos(mathLib."Grad>Rad"(lat2)) * mathLib.cos(mathLib."Grad>Rad"(long2));
+        expr2 := mathLib.cos(mathLib."Grad>Rad"(lat1)) * mathLib.sin(mathLib."Grad>Rad"(long1)) *
+                 mathLib.cos(mathLib."Grad>Rad"(lat2)) * mathLib.sin(mathLib."Grad>Rad"(long2));
+        expr3 := mathLib.sin(mathLib."Grad>Rad"(lat1)) * mathLib.sin(mathLib."Grad>Rad"(lat2));
+
+        distance := const1 * (mathLib.arcCos(mathLib."Grad>Rad"(expr1 + expr2 + expr3)) / 360);
+        //expr1 := mathLib.cos(lat1) * mathLib.cos(long1) * mathLib.cos(long2);
+        //expr2 := mathLib.cos(lat1) * mathLib.sin(lat2) * mathLib.cos(long2) * mathLib.sin(long2);
+        //expr3 := mathLib.sin(lat1) * mathLib.sin(long1);
+        //distance := const1 * (mathLib.arcCos(mathLib."Grad>Rad"(expr1 + expr2 + expr3)) / 360);
+    end;
+
+    procedure calcDistanceNMile(Latit1: Text[30]; Longit1: Text[30]; Latit2: Text[30]; Longit2: Text[30]) NMDist: Decimal
+    var
+        decLat1: Decimal;
+        decLong1: Decimal;
+        decLat2: Decimal;
+        decLong2: Decimal;
+        ldecDeg: Decimal;
+        ldecMnt: Decimal;
+        ldecSec: Decimal;
+        lintSign: Integer;
+        lcharQuadr: Text;
+        decDistFeet: Decimal;
+        "feet>nml": Decimal;
+
+    begin
+        // "decCoord>DMS"(strCoord: Text; var deg: Decimal; var mnt: Decimal; var sec: Decimal; var sign: Integer)
+        // "decCoord>Decimal"(deg: Decimal; mnt: Decimal; sec: Decimal; qdr: Text[1]): Decimal  
+        "feet>nml" := 6076.1154855643;
+        // Latit1
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(Latit1);
+        "decCoord>DMS"(Latit1, ldecDeg, ldecMnt, ldecSec, lintSign);
+        decLat1 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+        // Longit1
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(Longit1);
+        "decCoord>DMS"(Longit1, ldecDeg, ldecMnt, ldecSec, lintSign);
+        decLong1 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+        // Latit2
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(Latit2);
+        "decCoord>DMS"(Latit2, ldecDeg, ldecMnt, ldecSec, lintSign);
+        decLat2 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+        // Longit2
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(Longit2);
+        "decCoord>DMS"(Longit2, ldecDeg, ldecMnt, ldecSec, lintSign);
+        decLong2 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+
+        // distance in feet
+        decDistFeet := calc_distance_feet(decLat1, decLong1, decLat2, decLong2);
+        // Convert to nautical miles
+        NMDist := decDistFeet / "feet>nml";
+
+    end;
+
+    procedure calcDistHaver(Latit1: Text[30]; Longit1: Text[30]; Latit2: Text[30]; Longit2: Text[30]; UOMDist: Enum UOMDist) NMDist: Decimal
+    var
+        decLat1: Decimal;
+        decLong1: Decimal;
+        decLat2: Decimal;
+        decLong2: Decimal;
+        ldecDeg: Decimal;
+        ldecMnt: Decimal;
+        ldecSec: Decimal;
+        lintSign: Integer;
+        lcharQuadr: Text;
+        decDist: Decimal;
+        "feet>nml": Decimal;
+
+    begin
+        // "decCoord>DMS"(strCoord: Text; var deg: Decimal; var mnt: Decimal; var sec: Decimal; var sign: Integer)
+        // "decCoord>Decimal"(deg: Decimal; mnt: Decimal; sec: Decimal; qdr: Text[1]): Decimal  
+        // Latit1
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(Latit1);
+        "decCoord>DMS"(Latit1, ldecDeg, ldecMnt, ldecSec, lintSign);
+        decLat1 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+        // Longit1
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(Longit1);
+        "decCoord>DMS"(Longit1, ldecDeg, ldecMnt, ldecSec, lintSign);
+        decLong1 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+        // Latit2
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(Latit2);
+        "decCoord>DMS"(Latit2, ldecDeg, ldecMnt, ldecSec, lintSign);
+        decLat2 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+        // Longit2
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(Longit2);
+        "decCoord>DMS"(Longit2, ldecDeg, ldecMnt, ldecSec, lintSign);
+        decLong2 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+
+        // calc distance (in UOMDist) 
+        decDist := calc_dist_Haversine(decLat1, decLong1, decLat2, decLong2, UOMDist);
+        NMDist := decDist;
+
+    end;
+
+    procedure calcBearing(tlat1: Text[30]; tlong1: Text[30]; tlat2: Text[30]; tlong2: Text[30]; deg_rad: Boolean) Bearing: Decimal
+    //
+    // Calculates initial bearing (forward azimuth) for a great-circle arc to follow for GPS coordinates (lat1, long1) and (lat2, long2)
+    // deg_rad = true -> degrees (decimal)
+    //           false -> radians.
+    //
+    var
+        lat1: Decimal;
+        long1: Decimal;
+        lat2: Decimal;
+        long2: Decimal;
+        rLat1: Decimal;
+        rLong1: Decimal;
+        rLat2: Decimal;
+        rLong2: Decimal;
+        dLong: Decimal;
+        mathLib: Codeunit MathLib;
+        lRes: Decimal;
+        ldecDeg: Decimal;
+        ldecMnt: Decimal;
+        ldecSec: Decimal;
+        lintSign: Integer;
+        lcharQuadr: Text;
+
+    begin
+        // convert coordinates
+        // Lat1
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(tlat1);
+        "decCoord>DMS"(tlat1, ldecDeg, ldecMnt, ldecSec, lintSign);
+        lat1 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+        // Long1
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(tlong1);
+        "decCoord>DMS"(tlong1, ldecDeg, ldecMnt, ldecSec, lintSign);
+        long1 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+        // Lat2
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(tlat2);
+        "decCoord>DMS"(tlat2, ldecDeg, ldecMnt, ldecSec, lintSign);
+        lat2 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+        // Long2
+        decValInit(lcharQuadr, ldecDeg, ldecMnt, ldecSec);
+        lcharQuadr := setQdr(tlong2);
+        "decCoord>DMS"(tlong2, ldecDeg, ldecMnt, ldecSec, lintSign);
+        long2 := "decCoord>Decimal"(ldecDeg, ldecMnt, ldecSec, lcharQuadr);
+
+        rLat1 := mathLib."Grad>Rad"(lat1);
+        rLong1 := mathLib."Grad>Rad"(long1);
+        rLat2 := mathLib."Grad>Rad"(lat2);
+        rLong2 := mathLib."Grad>Rad"(long2);
+        dLong := rLong2 - rLong1;
+
+        lRes := mathLib.arcTan2(mathLib.sin(dLong) * mathLib.cos(rLat2), mathLib.cos(rLat1) * mathLib.sin(rLat2) - mathLib.sin(rLat1) * mathLib.cos(rLat2) * mathLib.cos(dLong));
+        if deg_rad then
+            // degrees
+            Bearing := mathLib."Rad>Deg"(lRes)
+        else
+            Bearing := lRes;
+    end;
+
+
+    local procedure getToken(var textVal: Text; sep: Text[1]) token: Text
+    var
+        pos: Integer;
+    begin
+        pos := StrPos(textVal, sep);
+        if pos > 0 then begin
+            token := CopyStr(textVal, 1, pos - 1);
+            if pos + 1 <= StrLen(textVal) then
+                textVal := CopyStr(textVal, pos + 1)
+            else
+                textVal := '';
+        end else begin
+            token := textVal;
+            textVal := '';
+        end;
+    end;
+
+    local procedure setQdr(tCoord: Text) lQuad: Text
+    var
+        lCoord: Text;
+    begin
+        lCoord := cleanCoord(tCoord);
+        lQuad := (UpperCase(CopyStr(lCoord, StrLen(lCoord))));
+    end;
+
+    local procedure cleanCoord(tCoord: Text): Text
+    begin
+        exit(DelChr(tCoord, '=', '°''"'));
+    end;
+
+    local procedure validLatitude(tValue: Text): Boolean
+    var
+        lDegVal: Text;
+        dDegVal: Decimal;
+    begin
+        // clear tValue
+        lDegVal := cleanCoord(tValue);
+        // test deg values in 0..90
+        lDegVal := getToken(lDegVal, ' ');
+        Evaluate(dDegVal, lDegVal);
+        if dDegVal > 90 then exit(false);
+        Clear(lDegVal);
+        // test quadrant in NS
+        lDegVal := setQdr(tValue);
+        if StrPos('NS', lDegVal) = 0 then exit(false);
+        exit(true);
+    end;
+
+    local procedure validLongitude(tValue: Text): Boolean
+    var
+        lDegVal: Text;
+        dDegVal: Decimal;
+    begin
+        // clear tValue
+        lDegVal := cleanCoord(tValue);
+        // test deg values in 0..90
+        lDegVal := getToken(lDegVal, ' ');
+        Evaluate(dDegVal, lDegVal);
+        if dDegVal > 180 then exit(false);
+        Clear(lDegVal);
+        // test quadrant in NS
+        lDegVal := setQdr(tValue);
+        if StrPos('EW', lDegVal) = 0 then exit(false);
+        exit(true);
+    end;
+
+    local procedure decValInit(var lChr: Text; var lDeg: Decimal; var lMnt: Decimal; var lSec: Decimal)
+    begin
+        lChr := '';
+        lDeg := 0;
+        lMnt := 0;
+        lSec := 0;
+
+    end;
+    /*
+    Function Convert_Decimal(Degree_Deg As String) As Double
+    ' Declare the variables to be double precision floating-point
+
+        Dim degrees As Double
+        Dim minutes As Double
+        Dim seconds As Double
+        ' Set degree to value before "°" of Argument Passed.
+        Degree_Deg = Replace(Degree_Deg, "~", "°")
+
+
+        degrees = CDbl(Left(Degree_Deg, InStr(1, Degree_Deg, "°") - 1))
+        ' Set minutes to the value between the "°" and the "'"
+        ' of the text string for the variable Degree_Deg divided by
+        ' 60. The Val function converts the text string to a number.
+        minutes = CDbl(Mid(Degree_Deg, InStr(1, Degree_Deg, "°") + 1, _
+                    InStr(1, Degree_Deg, "'") - InStr(1, Degree_Deg, "°") - 1)) / 60
+        ' Set seconds to the number to the right of "'" that is
+        ' converted to a value and then divided by 3600.
+        seconds = CDbl(Mid(Degree_Deg, InStr(1, Degree_Deg, "'") + _
+                1, Len(Degree_Deg) - InStr(1, Degree_Deg, "'") - 1)) / 3600
+
+        Convert_Decimal = degrees + minutes + seconds
+
+    End Function
+    */
+
+
+}

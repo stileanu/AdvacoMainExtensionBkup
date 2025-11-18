@@ -1,0 +1,531 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <!-- Header Section -->
+          <Rectangle Name="HeaderRect">
+            <Top>0in</Top>
+            <Left>0in</Left>
+            <Width>11in</Width>
+            <Height>1.5in</Height>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+                <Width>1pt</Width>
+              </Border>
+              <BackgroundColor>LightGray</BackgroundColor>
+            </Style>
+            <ReportItems>
+              <Textbox Name="CompanyNameHeader">
+                <Top>0.1in</Top>
+                <Left>0.1in</Left>
+                <Width>4in</Width>
+                <Height>0.3in</Height>
+                <Value>=Fields!CompanyName.Value</Value>
+                <Style>
+                  <FontSize>14pt</FontSize>
+                  <FontWeight>Bold</FontWeight>
+                </Style>
+              </Textbox>
+              <Textbox Name="ReportTitleHeader">
+                <Top>0.5in</Top>
+                <Left>0.1in</Left>
+                <Width>4in</Width>
+                <Height>0.4in</Height>
+                <Value>=Fields!ReportTitle.Value</Value>
+                <Style>
+                  <FontSize>16pt</FontSize>
+                  <FontWeight>Bold</FontWeight>
+                </Style>
+              </Textbox>
+              <Textbox Name="PrintDateHeader">
+                <Top>0.1in</Top>
+                <Left>7in</Left>
+                <Width>3in</Width>
+                <Height>0.3in</Height>
+                <Value>="Print Date: " + Fields!PrintDate.Value</Value>
+                <Style>
+                  <FontSize>10pt</FontSize>
+                  <TextAlign>Right</TextAlign>
+                </Style>
+              </Textbox>
+              <Textbox Name="FilterDescHeader">
+                <Top>1in</Top>
+                <Left>0.1in</Left>
+                <Width>10in</Width>
+                <Height>0.3in</Height>
+                <Value>=Fields!FilterDescription.Value</Value>
+                <Style>
+                  <FontSize>10pt</FontSize>
+                  <FontStyle>Italic</FontStyle>
+                </Style>
+              </Textbox>
+            </ReportItems>
+          </Rectangle>
+          <!-- Customer Details Table -->
+          <Tablix Name="CustomerDetailsTable">
+            <Top>1.7in</Top>
+            <Left>0in</Left>
+            <Width>11in</Width>
+            <Height>1in</Height>
+            <DataSetName>DataSet_Result</DataSetName>
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn>
+                  <Width>1in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>2.5in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>0.8in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>1.2in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>1.5in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>1.5in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>1in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>1.5in</Width>
+                </TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <!-- State Group Header -->
+                <TablixRow>
+                  <Height>0.3in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="StateGroupHeader">
+                          <Value>="Primary State: " + Fields!PrimaryState.Value + IIF(Fields!CustomerState.Value &lt;&gt; Fields!PrimaryState.Value, " (Also: " + Fields!CustomerState.Value + ")", "")</Value>
+                          <Style>
+                            <FontWeight>Bold</FontWeight>
+                            <BackgroundColor>LightGray</BackgroundColor>
+                            <FontSize>12pt</FontSize>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="StateGroupFiller1">
+                          <Value></Value>
+                          <Style>
+                            <BackgroundColor>LightGray</BackgroundColor>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="StateGroupFiller2">
+                          <Value></Value>
+                          <Style>
+                            <BackgroundColor>LightGray</BackgroundColor>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="StateGroupFiller3">
+                          <Value></Value>
+                          <Style>
+                            <BackgroundColor>LightGray</BackgroundColor>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="StateGroupFiller4">
+                          <Value></Value>
+                          <Style>
+                            <BackgroundColor>LightGray</BackgroundColor>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="StateGroupFiller5">
+                          <Value></Value>
+                          <Style>
+                            <BackgroundColor>LightGray</BackgroundColor>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="StateGroupFiller6">
+                          <Value></Value>
+                          <Style>
+                            <BackgroundColor>LightGray</BackgroundColor>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="StateGroupFiller7">
+                          <Value></Value>
+                          <Style>
+                            <BackgroundColor>LightGray</BackgroundColor>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <!-- Column Headers -->
+                <TablixRow>
+                  <Height>0.25in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CustomerNoHeader">
+                          <Value>Customer No.</Value>
+                          <Style>
+                            <FontWeight>Bold</FontWeight>
+                            <BackgroundColor>LightBlue</BackgroundColor>
+                            <TextAlign>Center</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CustomerNameHeader">
+                          <Value>Customer Name</Value>
+                          <Style>
+                            <FontWeight>Bold</FontWeight>
+                            <BackgroundColor>LightBlue</BackgroundColor>
+                            <TextAlign>Center</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CityHeader">
+                          <Value>City</Value>
+                          <Style>
+                            <FontWeight>Bold</FontWeight>
+                            <BackgroundColor>LightBlue</BackgroundColor>
+                            <TextAlign>Center</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="InvoicesHeader">
+                          <Value>Invoices</Value>
+                          <Style>
+                            <FontWeight>Bold</FontWeight>
+                            <BackgroundColor>LightBlue</BackgroundColor>
+                            <TextAlign>Center</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="RevenueHeader">
+                          <Value>Revenue</Value>
+                          <Style>
+                            <FontWeight>Bold</FontWeight>
+                            <BackgroundColor>LightBlue</BackgroundColor>
+                            <TextAlign>Center</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TaxExemptHeader">
+                          <Value>Tax Exempt</Value>
+                          <Style>
+                            <FontWeight>Bold</FontWeight>
+                            <BackgroundColor>LightBlue</BackgroundColor>
+                            <TextAlign>Center</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CertNoHeader">
+                          <Value>Certificate No.</Value>
+                          <Style>
+                            <FontWeight>Bold</FontWeight>
+                            <BackgroundColor>LightBlue</BackgroundColor>
+                            <TextAlign>Center</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="StatusHeader">
+                          <Value>Status</Value>
+                          <Style>
+                            <FontWeight>Bold</FontWeight>
+                            <BackgroundColor>LightBlue</BackgroundColor>
+                            <TextAlign>Center</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <!-- Data Row -->
+                <TablixRow>
+                  <Height>0.25in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CustomerNo">
+                          <Value>=Fields!CustomerNo.Value</Value>
+                          <Style>
+                            <TextAlign>Left</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CustomerName">
+                          <Value>=Fields!CustomerName.Value</Value>
+                          <Style>
+                            <TextAlign>Left</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CustomerCity">
+                          <Value>=Fields!CustomerCity.Value</Value>
+                          <Style>
+                            <TextAlign>Left</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="InvoiceCount">
+                          <Value>=Fields!InvoiceCount.Value</Value>
+                          <Style>
+                            <TextAlign>Center</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TotalRevenue">
+                          <Value>=Fields!TotalRevenue.Value</Value>
+                          <Style>
+                            <Format>C</Format>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="HasTaxExemptCert">
+                          <Value>=IIF(Fields!HasTaxExemptCert.Value = True, "Yes", "No")</Value>
+                          <Style>
+                            <TextAlign>Center</TextAlign>
+                            <Color>=IIF(Fields!HasTaxExemptCert.Value = True, "Green", "Red")</Color>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TaxExemptCertNo">
+                          <Value>=Fields!TaxExemptCertNo.Value</Value>
+                          <Style>
+                            <TextAlign>Left</TextAlign>
+                            <FontSize>8pt</FontSize>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TaxExemptStatus">
+                          <Value>=Fields!TaxExemptStatus.Value</Value>
+                          <Style>
+                            <TextAlign>Center</TextAlign>
+                            <FontSize>8pt</FontSize>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember>
+                  <Group Name="StateCustomerGroup">
+                    <GroupExpressions>
+                      <GroupExpression>=Fields!PrimaryState.Value</GroupExpression>
+                    </GroupExpressions>
+                  </Group>
+                  <TablixMembers>
+                    <TablixMember>
+                      <KeepWithGroup>After</KeepWithGroup>
+                    </TablixMember>
+                    <TablixMember>
+                      <Group Name="CustomerGroup">
+                        <GroupExpressions>
+                          <GroupExpression>=Fields!CustomerNo.Value</GroupExpression>
+                        </GroupExpressions>
+                      </Group>
+                      <Visibility>
+                        <Hidden>=IsNothing(Fields!CustomerNo.Value) OR Fields!CustomerNo.Value = ""</Hidden>
+                      </Visibility>
+                    </TablixMember>
+                  </TablixMembers>
+                </TablixMember>
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+                <Width>1pt</Width>
+              </Border>
+            </Style>
+          </Tablix>
+        </ReportItems>
+        <Height>3in</Height>
+        <Width>11in</Width>
+      </Body>
+      <Width>11in</Width>
+      <Height>3in</Height>
+    </ReportSection>
+  </ReportSections>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>f3d3b3a4-0b94-4c5c-8c4a-1a2b3c4d5e6f</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompanyName">
+          <DataField>CompanyName</DataField>
+        </Field>
+        <Field Name="ReportTitle">
+          <DataField>ReportTitle</DataField>
+        </Field>
+        <Field Name="FilterDescription">
+          <DataField>FilterDescription</DataField>
+        </Field>
+        <Field Name="PrintDate">
+          <DataField>PrintDate</DataField>
+        </Field>
+        <Field Name="CustomerNo">
+          <DataField>CustomerNo</DataField>
+        </Field>
+        <Field Name="CustomerName">
+          <DataField>CustomerName</DataField>
+        </Field>
+        <Field Name="CustomerState">
+          <DataField>CustomerState</DataField>
+        </Field>
+        <Field Name="PrimaryState">
+          <DataField>PrimaryState</DataField>
+        </Field>
+        <Field Name="CustomerCity">
+          <DataField>CustomerCity</DataField>
+        </Field>
+        <Field Name="CustomerAddress">
+          <DataField>CustomerAddress</DataField>
+        </Field>
+        <Field Name="CustomerPostCode">
+          <DataField>CustomerPostCode</DataField>
+        </Field>
+        <Field Name="TaxAreaCode">
+          <DataField>TaxAreaCode</DataField>
+        </Field>
+        <Field Name="TaxLiable">
+          <DataField>TaxLiable</DataField>
+        </Field>
+        <Field Name="HasTaxExemptCert">
+          <DataField>HasTaxExemptCert</DataField>
+        </Field>
+        <Field Name="TaxExemptCertNo">
+          <DataField>TaxExemptCertNo</DataField>
+        </Field>
+        <Field Name="TaxExemptStatus">
+          <DataField>TaxExemptStatus</DataField>
+        </Field>
+        <Field Name="TaxExemptExpiration">
+          <DataField>TaxExemptExpiration</DataField>
+        </Field>
+        <Field Name="TotalRevenue">
+          <DataField>TotalRevenue</DataField>
+        </Field>
+        <Field Name="TotalRevenueFormat">
+          <DataField>TotalRevenueFormat</DataField>
+        </Field>
+        <Field Name="TotalRevenueExclTax">
+          <DataField>TotalRevenueExclTax</DataField>
+        </Field>
+        <Field Name="TotalRevenueExclTaxFormat">
+          <DataField>TotalRevenueExclTaxFormat</DataField>
+        </Field>
+        <Field Name="TotalTaxAmount">
+          <DataField>TotalTaxAmount</DataField>
+        </Field>
+        <Field Name="TotalTaxAmountFormat">
+          <DataField>TotalTaxAmountFormat</DataField>
+        </Field>
+        <Field Name="InvoiceCount">
+          <DataField>InvoiceCount</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

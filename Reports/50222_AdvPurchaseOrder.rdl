@@ -1,0 +1,3918 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+      <rd:DataSourceID>62063e57-2b3f-45df-b6de-b5c498b40e22</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Tablix Name="Table1">
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn>
+                  <Width>1.16731in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>2.32315in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>0.6729in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>0.96061in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>0.96061in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>1.16731in</Width>
+                </TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <TablixRow>
+                  <Height>0.03125in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="HeaderData">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Cstr(Fields!CompanyAddress1.Value) + Chr(177) + 
+Cstr(Fields!CompanyAddress2.Value) + Chr(177) + 
+Cstr(Fields!CompanyAddress3.Value) + Chr(177) + 
+Cstr(Fields!CompanyAddress4.Value) + Chr(177) + 
+Cstr(Fields!CompanyAddress5.Value) + Chr(177) + 
+Cstr(Fields!CompanyAddress6.Value) + Chr(177) + 
+Cstr(Fields!CompanyAddress7.Value) + Chr(177) + 
+Cstr(Fields!CompanyAddress8.Value) + Chr(177) + 
+Cstr(Fields!BuyFromAddress1.Value) + Chr(177) + 
+Cstr(Fields!BuyFromAddress2.Value) + Chr(177) + 
+Cstr(Fields!BuyFromAddress3.Value) + Chr(177) + 
+Cstr(Fields!BuyFromAddress4.Value) + Chr(177) + 
+Cstr(Fields!BuyFromAddress5.Value) + Chr(177) + 
+Cstr(Fields!BuyFromAddress6.Value) + Chr(177) + 
+Cstr(Fields!BuyFromAddress7.Value) + Chr(177) + 
+Cstr(Fields!BuyFromAddress8.Value) + Chr(177) + 
+Cstr(Fields!ShipToAddress1.Value) + Chr(177) + 
+Cstr(Fields!ShipToAddress2.Value) + Chr(177) + 
+Cstr(Fields!ShipToAddress3.Value) + Chr(177) + 
+Cstr(Fields!ShipToAddress4.Value) + Chr(177) + 
+Cstr(Fields!ShipToAddress5.Value) + Chr(177) + 
+Cstr(Fields!ShipToAddress6.Value) + Chr(177) + 
+Cstr(Fields!ShipToAddress7.Value) + Chr(177) + 
+Cstr(Fields!ShipToAddress8.Value) + Chr(177) + 
+Cstr(CStr(Fields!No1_PurchaseHeader.Value)) + Chr(177) + 
+Cstr(CStr(Fields!OrderDate_PurchaseHeader.Value)) + Chr(177) + 
+Cstr(Fields!ShipmentMethodDescription.Value) + Chr(177) + 
+Cstr(CStr(Fields!ExptRecptDt_PurchaseHeader.Value)) + Chr(177) + 
+Cstr(Fields!PaymentTermsDescription.Value) + Chr(177) + 
+Cstr(CStr(Fields!YourRef_PurchaseHeader.Value)) + Chr(177) + 
+Cstr(CStr(Fields!SalesPurchPersonName.Value)) + Chr(177) + 
+Cstr(CStr(Fields!CompanyInformationPhoneNo.Value)) + Chr(177) + 
+Cstr(CStr(Fields!BuyfrVendNo_PurchaseHeader.Value)) + Chr(177) + 
+Cstr(CStr(Fields!VendTaxIdentificationType.Value)) + Chr(177) + 
+Cstr(Fields!CopyTxt.Value) + Chr(177) + 
+Cstr(Fields!PhoneNoCaption.Value) + Chr(177) + 
+Cstr(Fields!TermsCaption.Value) + Chr(177) + 
+Cstr(Fields!ShipViaCaption.Value) + Chr(177) + 
+Cstr(Fields!PurchOrderDateCaption.Value) + Chr(177) + 
+Cstr(Fields!PurchOrderNumCaption.Value) + Chr(177) + 
+Cstr(Fields!PurchOrderCaption.Value) + Chr(177) + 
+Cstr(Fields!ToCaption1.Value) + Chr(177) + 
+Cstr(Fields!ShipCaption.Value) + Chr(177) + 
+Cstr(Fields!BuyerCaption.Value) + Chr(177) + 
+Cstr(Fields!ConfirmToCaption.Value) + Chr(177) + 
+Cstr(Fields!VendorIDCaption.Value) + Chr(177) + 
+Cstr(Fields!ReceiveByCaption.Value) + Chr(177) + 
+Cstr(Fields!ToCaption.Value) + Chr(177) + 
+Cstr(Fields!PageCaption.Value) + Chr(177) + 
+Cstr(Fields!TaxIdentTypeCaption.Value) + Chr(177) + 
+CStr(Fields!VendorOrderNo_Lbl.Value) + Chr(177) +
+CStr(Fields!VendorInvoiceNo_Lbl.Value) + Chr(177) +
+CStr(Fields!VendorOrderNo.Value) + Chr(177) +
+Cstr(fields!VendorInvoiceNo.Value) + Chr(177) + 
+Cstr(Fields!CompanyInformationPhoneNo.Value) + Chr(177) + 
+Cstr(Fields!CompanyInformationFaxNo.Value) + Chr(177) + 
+Cstr(Fields!purchasenotes.Value) + Chr(177) + 
+Cstr(Fields!confirmto.Value) + Chr(177) + 
+Cstr(Fields!Vendorphoneno.Value) + Chr(177) + 
+Cstr(Fields!vendorfax.Value) + Chr(177) + 
+Cstr(Fields!POL1.Value) + Chr(177) + 
+Cstr(Fields!pol2.Value) + Chr(177) + 
+Cstr(Fields!pol3.Value) + Chr(177) + 
+Cstr(Fields!pol4.Value) + Chr(177) + 
+Cstr(Fields!pof1.Value) + Chr(177) + 
+Cstr(Fields!pof2.Value) + Chr(177) + 
+Cstr(Fields!pof3.Value) + Chr(177) + 
+Cstr(Fields!pof4.Value) + Chr(177) + 
+Cstr(Fields!pof5.Value) + Chr(177) +
+Cstr(Fields!ShippingAdvice.Value) + Chr(177) + 
+Cstr(Fields!Shipvia.Value) + Chr(177) + 
+Cstr(Fields!pof6.Value)</Value>
+                                  <Style>
+                                    <Color>Red</Color>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Visibility>
+                            <Hidden>true</Hidden>
+                          </Visibility>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox18">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <Color>Red</Color>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox18</rd:DefaultName>
+                          <Style>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox19">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <Color>Red</Color>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox19</rd:DefaultName>
+                          <Style>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="GroupOnFields">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=CStr(Fields!No_PurchaseHeader.Value) + Chr(177)+ CStr(Fields!CopyNo.Value)</Value>
+                                  <Style>
+                                    <Color>Red</Color>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Visibility>
+                            <Hidden>true</Hidden>
+                          </Visibility>
+                          <Style>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CopyLoopNumber">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <Color>Red</Color>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="textbox17">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>textbox17</rd:DefaultName>
+                          <Style>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.13889in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="textbox2">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!ItemNoCaption.Value</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>textbox2</rd:DefaultName>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="textbox3">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!DescriptionCaption.Value</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>textbox3</rd:DefaultName>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="textbox4">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!UnitCaption.Value</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>textbox4</rd:DefaultName>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="textbox8">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!QuantityCaption.Value</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Right</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>textbox8</rd:DefaultName>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="textbox9">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!UnitPriceCaption.Value</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Right</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>textbox9</rd:DefaultName>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="textbox10">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!TotalPriceCaption.Value</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Right</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>textbox10</rd:DefaultName>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.06944in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox21">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox21</rd:DefaultName>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>6</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.06944in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox27">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox27</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <TopBorder>
+                              <Style>Solid</Style>
+                            </TopBorder>
+                            <BackgroundColor>White</BackgroundColor>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>6</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.15509in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="ItemNumberToPrint">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!ItemNumberToPrint.Value</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Top</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PurchaseLineDescription">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Description_PurchaseLine.Value</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Top</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PurchaseLineUnitofMeasure">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!UnitofMeasure_PurchaseLine.Value</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Top</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PurchaseLineQuantity">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Code.BlankZero(Fields!Quantity_PurchaseLine.Value)</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <Format>=Fields!Quantity_PurchaseLineFormat.Value</Format>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Right</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Top</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="UnitPriceToPrint">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Code.BlankZero(Fields!UnitPriceToPrint.Value)</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <Format>=Fields!UnitPriceToPrintFormat.Value</Format>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Right</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Top</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                            <PaddingRight>5pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="AmountExclInvDiscControl53">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Code.BlankZero(Fields!AmountExclInvDisc.Value)</Value>
+                                  <Style>
+                                    <FontFamily>Segoe UI</FontFamily>
+                                    <FontSize>8pt</FontSize>
+                                    <Format>=Fields!AmountExclInvDiscFormat.Value</Format>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Right</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Top</VerticalAlign>
+                            <PaddingLeft>5pt</PaddingLeft>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.03125in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PageFooterCaptions">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <Color>Red</Color>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Visibility>
+                            <Hidden>=Code.SetData(Last(Fields!BreakdownTitle.Value) +Chr(177)+ 
+Last(Fields!BreakdownLabel1.Value) +Chr(177)+ 
+Last(Fields!BreakdownLabel2.Value) +Chr(177)+ 
+Last(Fields!BreakdownLabel3.Value) +Chr(177)+ 
+Last(Fields!BreakdownLabel4.Value) +Chr(177)+ 
+Last(Fields!SubtotalCaption.Value) +Chr(177)+ 
+Last(Fields!InvDiscCaption.Value) +Chr(177)+ 
+Last(Fields!TotalTaxLabel.Value) +Chr(177)+ 
+Last(Fields!TotalCaption.Value), 2)</Hidden>
+                          </Visibility>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <BackgroundColor>White</BackgroundColor>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PageFooterValues">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=CStr(last(Fields!BreakdownAmt1.Value)) +Chr(177)+ 
+CStr(last(Fields!BreakdownAmt2.Value)) +Chr(177)+ 
+CStr(last(Fields!BreakdownAmt3.Value)) +Chr(177)+ 
+CStr(last(Fields!BreakdownAmt4.Value)) +Chr(177)+ 
+CStr(Sum(Fields!AmountExclInvDisc.Value)) +Chr(177)+ 
+CStr(Sum(Fields!InvDiscountAmt_PurchaseLine.Value)) +Chr(177)+ 
+CStr(Last(Fields!TaxAmount.Value)) +Chr(177)+ 
+CStr(Sum(Fields!LineAmtTaxAmtInvDiscountAmt.Value))</Value>
+                                  <Style>
+                                    <Color>Red</Color>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Visibility>
+                            <Hidden>true</Hidden>
+                          </Visibility>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PageFooterFormats">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=First(Fields!BreakdownAmt1Format.Value) +Chr(177)+ 
+First(Fields!BreakdownAmt2Format.Value) +Chr(177)+ 
+First(Fields!BreakdownAmt3Format.Value) +Chr(177)+ 
+First(Fields!BreakdownAmt4Format.Value) +Chr(177)+ 
+First(Fields!AmountExclInvDiscFormat.Value) +Chr(177)+ 
+First(Fields!InvDiscountAmt_PurchaseLineFormat.Value) +Chr(177)+ 
+First(Fields!TaxAmountFormat.Value) +Chr(177)+ 
+First(Fields!LineAmtTaxAmtInvDiscountAmtFormat.Value)</Value>
+                                  <Style>
+                                    <Color>Red</Color>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Visibility>
+                            <Hidden>true</Hidden>
+                          </Visibility>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PrintFooter">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=last(Fields!PrintFooter.Value)</Value>
+                                  <Style>
+                                    <Color>Red</Color>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Visibility>
+                            <Hidden>true</Hidden>
+                          </Visibility>
+                          <Style>
+                            <BackgroundColor>White</BackgroundColor>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="textbox14">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>textbox14</rd:DefaultName>
+                          <Style>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="textbox15">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>textbox15</rd:DefaultName>
+                          <Style>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember>
+                  <Group Name="Table1_Group1">
+                    <GroupExpressions>
+                      <GroupExpression>=Fields!No_PurchaseHeader.Value</GroupExpression>
+                      <GroupExpression>=Fields!CopyNo.Value</GroupExpression>
+                    </GroupExpressions>
+                    <PageBreak>
+                      <BreakLocation>Start</BreakLocation>
+                      <ResetPageNumber>true</ResetPageNumber>
+                    </PageBreak>
+                  </Group>
+                  <TablixMembers>
+                    <TablixMember>
+                      <KeepWithGroup>After</KeepWithGroup>
+                      <RepeatOnNewPage>true</RepeatOnNewPage>
+                      <KeepTogether>true</KeepTogether>
+                    </TablixMember>
+                    <TablixMember>
+                      <KeepWithGroup>After</KeepWithGroup>
+                      <RepeatOnNewPage>true</RepeatOnNewPage>
+                      <KeepTogether>true</KeepTogether>
+                    </TablixMember>
+                    <TablixMember>
+                      <KeepWithGroup>After</KeepWithGroup>
+                      <RepeatOnNewPage>true</RepeatOnNewPage>
+                    </TablixMember>
+                    <TablixMember>
+                      <KeepWithGroup>After</KeepWithGroup>
+                      <RepeatOnNewPage>true</RepeatOnNewPage>
+                    </TablixMember>
+                    <TablixMember>
+                      <Group Name="Table1_Details_Group">
+                        <DataElementName>Detail</DataElementName>
+                      </Group>
+                      <TablixMembers>
+                        <TablixMember />
+                      </TablixMembers>
+                      <DataElementName>Detail_Collection</DataElementName>
+                      <DataElementOutput>Output</DataElementOutput>
+                      <KeepTogether>true</KeepTogether>
+                    </TablixMember>
+                    <TablixMember>
+                      <KeepWithGroup>Before</KeepWithGroup>
+                      <KeepTogether>true</KeepTogether>
+                    </TablixMember>
+                  </TablixMembers>
+                </TablixMember>
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <DataSetName>DataSet_Result</DataSetName>
+            <Left>0.06476in</Left>
+            <Height>0.49536in</Height>
+            <Width>7.25189in</Width>
+            <Style />
+          </Tablix>
+        </ReportItems>
+        <Height>0.51619in</Height>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+        </Style>
+      </Body>
+      <Width>7.35687in</Width>
+      <Page>
+        <PageHeader>
+          <Height>4.24112in</Height>
+          <PrintOnFirstPage>true</PrintOnFirstPage>
+          <PrintOnLastPage>true</PrintOnLastPage>
+          <ReportItems>
+            <Textbox Name="TermsCaption1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(37,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.48478in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>0.77584in</Width>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipViaCaption1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(38,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.85978in</Top>
+              <Height>11pt</Height>
+              <Width>0.88936in</Width>
+              <ZIndex>1</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="PurchOrderCaption1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=IIF(false,Code.SetData(ReportItems!HeaderData.Value,1),Code.GetData(41,1))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>14pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.99258in</Top>
+              <Left>3.42844in</Left>
+              <Height>20pt</Height>
+              <Width>3.88583in</Width>
+              <ZIndex>2</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ToCaption11">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(42,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.55959in</Top>
+              <Left>3.85481in</Left>
+              <Height>9.86536pt</Height>
+              <Width>0.33071in</Width>
+              <ZIndex>3</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipCaption1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(43,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.40681in</Top>
+              <Left>3.83413in</Left>
+              <Height>11pt</Height>
+              <Width>0.49803in</Width>
+              <ZIndex>4</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyerCaption1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>= Code.GetData(44,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.49867in</Top>
+              <Height>11pt</Height>
+              <Width>0.88257in</Width>
+              <ZIndex>5</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ReceiveByCaption1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(47,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.332in</Top>
+              <Height>11pt</Height>
+              <Width>0.89498in</Width>
+              <ZIndex>6</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ToCaption1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(48,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.40681in</Top>
+              <Left>0.04696in</Left>
+              <Height>11pt</Height>
+              <Width>0.33071in</Width>
+              <ZIndex>7</ZIndex>
+              <Style>
+                <VerticalAlign>Top</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="PaymentTermsDescription1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(29,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.48478in</Top>
+              <Left>5.14613in</Left>
+              <Height>11pt</Height>
+              <Width>0.93768in</Width>
+              <ZIndex>8</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipmentMethodDescription1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(71,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.85978in</Top>
+              <Left>0.89498in</Left>
+              <Height>11pt</Height>
+              <Width>2.91684in</Width>
+              <ZIndex>9</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipToAddress81">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(24,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.56175in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>2.08448in</Width>
+              <ZIndex>10</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyFromAddress81">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(16,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.56175in</Top>
+              <Left>0.39785in</Left>
+              <Height>11pt</Height>
+              <Width>3.31476in</Width>
+              <ZIndex>11</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="SalesPurchPersonName1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(31,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.49867in</Top>
+              <Left>0.89498in</Left>
+              <Height>11pt</Height>
+              <Width>2.91684in</Width>
+              <ZIndex>12</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipToAddress71">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(23,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.39508in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>2.08448in</Width>
+              <ZIndex>13</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipToAddress61">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(22,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.22858in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>2.08448in</Width>
+              <ZIndex>14</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipToAddress51">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(21,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.06902in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>2.08448in</Width>
+              <ZIndex>15</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipToAddress41">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(20,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.90837in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>2.08448in</Width>
+              <ZIndex>16</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipToAddress31">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(19,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.74157in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>2.08448in</Width>
+              <ZIndex>17</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipToAddress21">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(18,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.57217in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>2.08448in</Width>
+              <ZIndex>18</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipToAddress11">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(17,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.40681in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>2.08448in</Width>
+              <ZIndex>19</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="PurchaseHeaderExpectedReceiptDate1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(28,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <Format>d</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.332in</Top>
+              <Left>0.89498in</Left>
+              <Height>11pt</Height>
+              <Width>2.90709in</Width>
+              <ZIndex>20</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyFromAddress71">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(15,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.39508in</Top>
+              <Left>0.39785in</Left>
+              <Height>11pt</Height>
+              <Width>3.31476in</Width>
+              <ZIndex>21</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyFromAddress61">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(14,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.22858in</Top>
+              <Left>0.39785in</Left>
+              <Height>11pt</Height>
+              <Width>3.31476in</Width>
+              <ZIndex>22</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyFromAddress51">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(13,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.06902in</Top>
+              <Left>0.39785in</Left>
+              <Height>11pt</Height>
+              <Width>3.31476in</Width>
+              <ZIndex>23</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyFromAddress41">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(12,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.90837in</Top>
+              <Left>0.40604in</Left>
+              <Height>11pt</Height>
+              <Width>3.30657in</Width>
+              <ZIndex>24</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyFromAddress31">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(11,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.74157in</Top>
+              <Left>0.39785in</Left>
+              <Height>11pt</Height>
+              <Width>3.31476in</Width>
+              <ZIndex>25</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyFromAddress21">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(10,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.57217in</Top>
+              <Left>0.39785in</Left>
+              <Height>11pt</Height>
+              <Width>3.31476in</Width>
+              <ZIndex>26</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyFromAddress11">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(9,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.40681in</Top>
+              <Left>0.39785in</Left>
+              <Height>11pt</Height>
+              <Width>3.31476in</Width>
+              <ZIndex>27</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CopyTxt1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(35,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.11758in</Top>
+              <Left>0.05275in</Left>
+              <Height>11pt</Height>
+              <Width>7.26152in</Width>
+              <ZIndex>28</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CompanyAddress61">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(56,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.66529in</Top>
+              <Left>0.72777in</Left>
+              <Height>11pt</Height>
+              <Width>2.36237in</Width>
+              <ZIndex>29</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CompanyAddress41">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(55,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.48473in</Top>
+              <Left>0.72777in</Left>
+              <Height>11pt</Height>
+              <Width>2.36237in</Width>
+              <ZIndex>30</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CompanyAddress31">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(3,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.31806in</Top>
+              <Left>0.07865in</Left>
+              <Height>11pt</Height>
+              <Width>3.33787in</Width>
+              <ZIndex>31</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CompanyAddress21">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(2,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.16666in</Top>
+              <Left>0.09254in</Left>
+              <Height>11pt</Height>
+              <Width>3.33787in</Width>
+              <ZIndex>32</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CompanyAddress11">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=IIF(false,Code.SetData(ReportItems!HeaderData.Value,1),Code.GetData(1,1))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Left>0.07865in</Left>
+              <Height>10.99952pt</Height>
+              <Width>3.35176in</Width>
+              <ZIndex>33</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="PageNumberTextBox">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(49,1) &amp;" "  &amp;code.GetGroupPageNumber(code.IsNewPage(ReportItems!GroupOnFields.Value),Globals!PageNumber)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.64544in</Top>
+              <Left>3.60745in</Left>
+              <Height>11pt</Height>
+              <Width>3.74942in</Width>
+              <ZIndex>34</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox22">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=code.getdata(61,1)</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox22</rd:DefaultName>
+              <Top>0.05684in</Top>
+              <Left>4.64159in</Left>
+              <Height>0.16528in</Height>
+              <Width>1.32292in</Width>
+              <ZIndex>35</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox23">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=code.getdata(62,1)</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox22</rd:DefaultName>
+              <Top>0.23601in</Top>
+              <Left>4.64159in</Left>
+              <Height>0.14917in</Height>
+              <Width>1.32292in</Width>
+              <ZIndex>36</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox24">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=code.getdata(63,1)</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox22</rd:DefaultName>
+              <Top>0.41295in</Top>
+              <Left>4.64159in</Left>
+              <Height>0.14917in</Height>
+              <Width>1.32292in</Width>
+              <ZIndex>37</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox26">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=code.getdata(65,1)</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox22</rd:DefaultName>
+              <Top>0.05683in</Top>
+              <Left>6.03395in</Left>
+              <Height>0.16528in</Height>
+              <Width>1.32292in</Width>
+              <ZIndex>38</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox28">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=code.getdata(66,1)</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox22</rd:DefaultName>
+              <Top>0.236in</Top>
+              <Left>6.03395in</Left>
+              <Height>0.14917in</Height>
+              <Width>1.32292in</Width>
+              <ZIndex>39</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox29">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.BlankZero(CDec(Cstr(Choose(1,Split(Cstr(code.getdata(67,1)),Chr(177))))))</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox22</rd:DefaultName>
+              <Top>0.41294in</Top>
+              <Left>6.03395in</Left>
+              <Height>0.14917in</Height>
+              <Width>1.32292in</Width>
+              <ZIndex>40</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipViaCaption2">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Method</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.02645in</Top>
+              <Height>11pt</Height>
+              <Width>0.88936in</Width>
+              <ZIndex>41</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipmentMethodDescription2">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(27,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.02645in</Top>
+              <Left>0.89498in</Left>
+              <Height>11pt</Height>
+              <Width>2.91684in</Width>
+              <ZIndex>42</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipViaCaption3">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Shipping Advice</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.17922in</Top>
+              <Height>11pt</Height>
+              <Width>0.88936in</Width>
+              <ZIndex>43</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipmentMethodDescription3">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(70,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.17922in</Top>
+              <Left>0.89498in</Left>
+              <Height>11pt</Height>
+              <Width>2.90147in</Width>
+              <ZIndex>44</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="BuyerCaption2">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Notes</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.65145in</Top>
+              <Height>11pt</Height>
+              <Width>0.88257in</Width>
+              <ZIndex>45</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="SalesPurchPersonName2">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(57,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.65145in</Top>
+              <Left>0.89498in</Left>
+              <Height>11pt</Height>
+              <Width>5.51934in</Width>
+              <ZIndex>46</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="PhoneNoCaption2">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Vendor No.</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.85978in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>0.78179in</Width>
+              <ZIndex>47</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CompanyInformationPhoneNo2">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(33,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.85978in</Top>
+              <Left>5.14613in</Left>
+              <Height>11pt</Height>
+              <Width>1.29035in</Width>
+              <ZIndex>48</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="PhoneNoCaption3">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Confirm To</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.02645in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>0.78179in</Width>
+              <ZIndex>49</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CompanyInformationPhoneNo3">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(58,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.02645in</Top>
+              <Left>5.14613in</Left>
+              <Height>11pt</Height>
+              <Width>2.15851in</Width>
+              <ZIndex>50</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="PhoneNoCaption4">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Phone No.</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.17922in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>0.78179in</Width>
+              <ZIndex>51</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CompanyInformationPhoneNo4">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(59,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.17922in</Top>
+              <Left>5.14613in</Left>
+              <Height>11pt</Height>
+              <Width>1.29035in</Width>
+              <ZIndex>52</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="PhoneNoCaption5">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Fax No.</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.332in</Top>
+              <Left>4.32862in</Left>
+              <Height>11pt</Height>
+              <Width>0.78179in</Width>
+              <ZIndex>53</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CompanyInformationPhoneNo5">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(60,1)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>3.332in</Top>
+              <Left>5.14613in</Left>
+              <Height>11pt</Height>
+              <Width>1.29035in</Width>
+              <ZIndex>54</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipViaCaption4">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value EvaluationMode="Constant">Phone No.</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.48473in</Top>
+              <Left>0.09535in</Left>
+              <Height>11pt</Height>
+              <Width>0.61853in</Width>
+              <ZIndex>55</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="ShipViaCaption5">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Fax No.</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.64141in</Top>
+              <Left>0.09535in</Left>
+              <Height>11pt</Height>
+              <Width>0.61853in</Width>
+              <ZIndex>56</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox31">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=code.getdata(69,1)</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox22</rd:DefaultName>
+              <Top>0.24988in</Top>
+              <Left>6.03395in</Left>
+              <Height>0.14917in</Height>
+              <Width>1.32292in</Width>
+              <ZIndex>57</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox32">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(72,1)</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox22</rd:DefaultName>
+              <Top>0.42683in</Top>
+              <Left>6.03395in</Left>
+              <Height>0.14917in</Height>
+              <Width>1.32292in</Width>
+              <ZIndex>58</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+          </ReportItems>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+          </Style>
+        </PageHeader>
+        <PageFooter>
+          <Height>1.87642in</Height>
+          <PrintOnFirstPage>true</PrintOnFirstPage>
+          <PrintOnLastPage>true</PrintOnLastPage>
+          <ReportItems>
+            <Textbox Name="Textbox45">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>REF. Quality Clause:</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox45</rd:DefaultName>
+              <Top>1.11991in</Top>
+              <Left>0.08572in</Left>
+              <Height>0.26042in</Height>
+              <Width>1.13672in</Width>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox46">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!qualityclause.Value</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox45</rd:DefaultName>
+              <Top>1.11991in</Top>
+              <Left>1.22244in</Left>
+              <Height>0.26042in</Height>
+              <Width>4.10547in</Width>
+              <ZIndex>1</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Line Name="Line1">
+              <Top>1.33888in</Top>
+              <Left>5.40672in</Left>
+              <Height>0in</Height>
+              <Width>1.89792in</Width>
+              <ZIndex>2</ZIndex>
+              <Style>
+                <Border>
+                  <Style>Solid</Style>
+                </Border>
+              </Style>
+            </Line>
+            <Textbox Name="Textbox47">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Authorized Signature</Value>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox47</rd:DefaultName>
+              <Top>1.35277in</Top>
+              <Left>5.41714in</Left>
+              <Height>0.1697in</Height>
+              <Width>1.8875in</Width>
+              <ZIndex>3</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox48">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Access this document at </Value>
+                      <Style />
+                    </TextRun>
+                    <TextRun>
+                      <Value>http://www.advaco.com/Documents/forms.html</Value>
+                      <MarkupType>HTML</MarkupType>
+                      <Style />
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox47</rd:DefaultName>
+              <Top>1.31783in</Top>
+              <Left>0.08572in</Left>
+              <Height>0.20464in</Height>
+              <Width>5.24219in</Width>
+              <ZIndex>4</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox49">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Please advise of changes and possible delays</Value>
+                      <Style>
+                        <FontSize>12pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox47</rd:DefaultName>
+              <Top>1.57803in</Top>
+              <Left>0.08572in</Left>
+              <Height>0.29839in</Height>
+              <Width>7.21892in</Width>
+              <ZIndex>5</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox12">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(2,2)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.40398in</Top>
+              <Left>2.91989in</Left>
+              <Height>11pt</Height>
+              <Width>1.15748in</Width>
+              <ZIndex>6</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox111">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.BlankZero(CDec(Cstr(Choose(1,Split(Cstr(ReportItems!PageFooterValues.Value),Chr(177))))))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <Format>=Cstr(Choose(1,Split(Cstr(ReportItems!PageFooterFormats.Value),Chr(177))))</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.40396in</Top>
+              <Left>4.07737in</Left>
+              <Height>11pt</Height>
+              <Width>0.82677in</Width>
+              <ZIndex>7</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox7">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(7,2)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.40396in</Top>
+              <Left>4.907in</Left>
+              <Height>11pt</Height>
+              <Width>1.15748in</Width>
+              <ZIndex>8</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="AmountAmountExclInvDisc">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=CDec(Cstr(Choose(6,Split(Cstr(ReportItems!PageFooterValues.Value),Chr(177)))))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <Format>=Cstr(Choose(6,Split(Cstr(ReportItems!PageFooterFormats.Value),Chr(177))))</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.40398in</Top>
+              <Left>6.06448in</Left>
+              <Height>11pt</Height>
+              <Width>1.24016in</Width>
+              <ZIndex>9</ZIndex>
+              <Visibility>
+                <Hidden>=Not(CBool(ReportItems!PrintFooter.Value))</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style />
+            </Textbox>
+            <Textbox Name="textbox6">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(1,2)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.23743in</Top>
+              <Left>2.91989in</Left>
+              <Height>11pt</Height>
+              <Width>1.98425in</Width>
+              <ZIndex>10</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox5">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(6,2)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.23742in</Top>
+              <Left>4.907in</Left>
+              <Height>11pt</Height>
+              <Width>1.15748in</Width>
+              <ZIndex>11</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=CDec(Cstr(Choose(5,Split(Cstr(ReportItems!PageFooterValues.Value),Chr(177)))))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                        <Format>=Cstr(Choose(5,Split(Cstr(ReportItems!PageFooterFormats.Value),Chr(177))))</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.2512in</Top>
+              <Left>6.07411in</Left>
+              <Height>11pt</Height>
+              <Width>1.24016in</Width>
+              <ZIndex>12</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style />
+            </Textbox>
+            <Textbox Name="textbox68">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(3,2)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.57049in</Top>
+              <Left>2.91989in</Left>
+              <Height>11pt</Height>
+              <Width>1.15748in</Width>
+              <ZIndex>13</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox67">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.BlankZero(CDec(Cstr(Choose(2,Split(Cstr(ReportItems!PageFooterValues.Value),Chr(177))))))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <Format>=Cstr(Choose(2,Split(Cstr(ReportItems!PageFooterFormats.Value),Chr(177))))</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.57049in</Top>
+              <Left>4.07737in</Left>
+              <Height>11pt</Height>
+              <Width>0.82677in</Width>
+              <ZIndex>14</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox66">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(8,2)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.57049in</Top>
+              <Left>4.907in</Left>
+              <Height>11pt</Height>
+              <Width>1.15748in</Width>
+              <ZIndex>15</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox65">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=CDec(Cstr(Choose(7,Split(Cstr(ReportItems!PageFooterValues.Value),Chr(177)))))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <Format>=Cstr(Choose(7,Split(Cstr(ReportItems!PageFooterFormats.Value),Chr(177))))</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.57049in</Top>
+              <Left>6.06448in</Left>
+              <Height>11pt</Height>
+              <Width>1.24016in</Width>
+              <ZIndex>16</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style />
+            </Textbox>
+            <Textbox Name="textbox70">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(4,2)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.73703in</Top>
+              <Left>2.91989in</Left>
+              <Height>11pt</Height>
+              <Width>1.15748in</Width>
+              <ZIndex>17</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox69">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.BlankZero(CDec(Cstr(Choose(3,Split(Cstr(ReportItems!PageFooterValues.Value),Chr(177))))))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <Format>=Cstr(Choose(3,Split(Cstr(ReportItems!PageFooterFormats.Value),Chr(177))))</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.73703in</Top>
+              <Left>4.07737in</Left>
+              <Height>11pt</Height>
+              <Width>0.82677in</Width>
+              <ZIndex>18</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox72">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(9,2)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.90364in</Top>
+              <Left>4.907in</Left>
+              <Height>11pt</Height>
+              <Width>1.15748in</Width>
+              <ZIndex>19</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox71">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=CDec(Cstr(Choose(8,Split(Cstr(ReportItems!PageFooterValues.Value),Chr(177)))))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                        <Format>=Cstr(Choose(8,Split(Cstr(ReportItems!PageFooterFormats.Value),Chr(177))))</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.90364in</Top>
+              <Left>6.06448in</Left>
+              <Height>11pt</Height>
+              <Width>1.24016in</Width>
+              <ZIndex>20</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style />
+            </Textbox>
+            <Textbox Name="textbox74">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.GetData(5,2)</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.90356in</Top>
+              <Left>2.91989in</Left>
+              <Height>11pt</Height>
+              <Width>1.14359in</Width>
+              <ZIndex>21</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="textbox73">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Code.BlankZero(CDec(Cstr(Choose(4,Split(Cstr(ReportItems!PageFooterValues.Value),Chr(177))))))</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <Format>=Cstr(Choose(4,Split(Cstr(ReportItems!PageFooterFormats.Value),Chr(177))))</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.90356in</Top>
+              <Left>4.07737in</Left>
+              <Height>11pt</Height>
+              <Width>0.82677in</Width>
+              <ZIndex>22</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox11">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value />
+                      <Style />
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox11</rd:DefaultName>
+              <Top>0.82031in</Top>
+              <Left>6.06379in</Left>
+              <Height>5pt</Height>
+              <Width>1.25286in</Width>
+              <ZIndex>23</ZIndex>
+              <Visibility>
+                <Hidden>=Not(CBool(ReportItems!PrintFooter.Value))</Hidden>
+              </Visibility>
+              <DataElementOutput>NoOutput</DataElementOutput>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <TopBorder>
+                  <Style>Solid</Style>
+                </TopBorder>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox20">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value />
+                      <Style />
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox20</rd:DefaultName>
+              <Top>0.23742in</Top>
+              <Left>0.08572in</Left>
+              <Height>1.639in</Height>
+              <Width>0.01042in</Width>
+              <ZIndex>24</ZIndex>
+              <Visibility>
+                <Hidden>=NOT(Code.EndDocument())</Hidden>
+              </Visibility>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="TotalPages">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Globals!TotalPages</Value>
+                      <Style>
+                        <Color>Red</Color>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <Top>0.77833in</Top>
+              <Left>5.38846in</Left>
+              <Height>0.05586in</Height>
+              <Width>0.29858in</Width>
+              <ZIndex>25</ZIndex>
+              <Visibility>
+                <Hidden>true</Hidden>
+              </Visibility>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+          </ReportItems>
+          <Style />
+        </PageFooter>
+        <LeftMargin>30pt</LeftMargin>
+        <RightMargin>30pt</RightMargin>
+        <TopMargin>30pt</TopMargin>
+        <BottomMargin>42pt</BottomMargin>
+        <Style>
+          <BackgroundImage>
+            <Source>Embedded</Source>
+            <Value>POWatermark31024_1</Value>
+            <MIMEType>image/jpeg</MIMEType>
+          </BackgroundImage>
+        </Style>
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+
+Shared offset as Integer
+Shared newPage as Object
+Shared currentgroup1 as Object
+Shared currentgroup2 as Object
+Public Function GetGroupPageNumber(NewPage as Boolean, pagenumber as Integer) as Object
+  If NewPage
+    offset = pagenumber - 1
+  End If
+  Return pagenumber - offset
+End Function
+
+Public Function IsNewPage(groups as Object) As Boolean
+newPage = FALSE
+dim group1 as Object
+dim group2 as Object
+group1=CStr(Choose(1,Split(CStr(groups),Chr(177))))
+group2=CStr(Choose(2,Split(CStr(groups),Chr(177))))
+If Not (group1 = currentgroup1)
+    newPage = TRUE
+    currentgroup1 = group1
+    currentgroup2 = group2
+    ELSE 
+      If Not (group2 = currentgroup2)
+        newPage = TRUE 
+        currentgroup2 = group2
+     End If
+  End If
+  Return newPage
+End Function
+
+Shared Data1 as Object
+Shared Data2 as Object
+
+Public Function GetData(Num as Integer, Group as integer) as Object
+if Group = 1 then
+   Return Cstr(Choose(Num, Split(Cstr(Data1),Chr(177))))
+End If
+
+if Group = 2 then
+   Return Cstr(Choose(Num, Split(Cstr(Data2),Chr(177))))
+End If
+End Function
+
+Public Function SetData(NewData as Object,Group as integer)
+  If Group = 1 and NewData &lt;&gt; "" Then
+      Data1 = NewData
+  End If
+  If Group = 2 and NewData &lt;&gt; "" Then
+      Data2 = NewData
+  End If
+
+  Return True
+End Function
+Public Function EndDocument() as Boolean
+    Return Me.Report.Globals!PageNumber = Me.Report.Globals!TotalPages
+End Function
+</Code>
+  <EmbeddedImages>
+    <EmbeddedImage Name="POWatermark31024_1">
+      <MIMEType>image/jpeg</MIMEType>
+      <ImageData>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
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9HZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9LZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZ
+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9HZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9LZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9HZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9LZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9HZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9LZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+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
+AAAAAAAAAAAAAAAAAAAAAAAAAAAf/9HZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9LZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9k=</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>39aba251-06dc-4c1f-a8cd-7e293bfcad22</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="No_PurchaseHeader">
+          <DataField>No_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="purchasenotes">
+          <DataField>purchasenotes</DataField>
+        </Field>
+        <Field Name="POL1">
+          <DataField>POL1</DataField>
+        </Field>
+        <Field Name="pol2">
+          <DataField>pol2</DataField>
+        </Field>
+        <Field Name="pol3">
+          <DataField>pol3</DataField>
+        </Field>
+        <Field Name="pol4">
+          <DataField>pol4</DataField>
+        </Field>
+        <Field Name="pof1">
+          <DataField>pof1</DataField>
+        </Field>
+        <Field Name="pof2">
+          <DataField>pof2</DataField>
+        </Field>
+        <Field Name="pof3">
+          <DataField>pof3</DataField>
+        </Field>
+        <Field Name="pof4">
+          <DataField>pof4</DataField>
+        </Field>
+        <Field Name="pof5">
+          <DataField>pof5</DataField>
+        </Field>
+        <Field Name="pof6">
+          <DataField>pof6</DataField>
+        </Field>
+        <Field Name="CompanyAddress1">
+          <DataField>CompanyAddress1</DataField>
+        </Field>
+        <Field Name="CompanyAddress2">
+          <DataField>CompanyAddress2</DataField>
+        </Field>
+        <Field Name="CompanyAddress3">
+          <DataField>CompanyAddress3</DataField>
+        </Field>
+        <Field Name="CompanyAddress4">
+          <DataField>CompanyAddress4</DataField>
+        </Field>
+        <Field Name="CompanyAddress5">
+          <DataField>CompanyAddress5</DataField>
+        </Field>
+        <Field Name="CompanyAddress6">
+          <DataField>CompanyAddress6</DataField>
+        </Field>
+        <Field Name="CopyTxt">
+          <DataField>CopyTxt</DataField>
+        </Field>
+        <Field Name="BuyFromAddress1">
+          <DataField>BuyFromAddress1</DataField>
+        </Field>
+        <Field Name="BuyFromAddress2">
+          <DataField>BuyFromAddress2</DataField>
+        </Field>
+        <Field Name="BuyFromAddress3">
+          <DataField>BuyFromAddress3</DataField>
+        </Field>
+        <Field Name="BuyFromAddress4">
+          <DataField>BuyFromAddress4</DataField>
+        </Field>
+        <Field Name="BuyFromAddress5">
+          <DataField>BuyFromAddress5</DataField>
+        </Field>
+        <Field Name="BuyFromAddress6">
+          <DataField>BuyFromAddress6</DataField>
+        </Field>
+        <Field Name="BuyFromAddress7">
+          <DataField>BuyFromAddress7</DataField>
+        </Field>
+        <Field Name="ExptRecptDt_PurchaseHeader">
+          <DataField>ExptRecptDt_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="ShipToAddress1">
+          <DataField>ShipToAddress1</DataField>
+        </Field>
+        <Field Name="ShipToAddress2">
+          <DataField>ShipToAddress2</DataField>
+        </Field>
+        <Field Name="ShipToAddress3">
+          <DataField>ShipToAddress3</DataField>
+        </Field>
+        <Field Name="ShipToAddress4">
+          <DataField>ShipToAddress4</DataField>
+        </Field>
+        <Field Name="ShipToAddress5">
+          <DataField>ShipToAddress5</DataField>
+        </Field>
+        <Field Name="ShipToAddress6">
+          <DataField>ShipToAddress6</DataField>
+        </Field>
+        <Field Name="ShipToAddress7">
+          <DataField>ShipToAddress7</DataField>
+        </Field>
+        <Field Name="BuyfrVendNo_PurchaseHeader">
+          <DataField>BuyfrVendNo_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="confirmto">
+          <DataField>confirmto</DataField>
+        </Field>
+        <Field Name="Vendorphoneno">
+          <DataField>Vendorphoneno</DataField>
+        </Field>
+        <Field Name="vendorfax">
+          <DataField>vendorfax</DataField>
+        </Field>
+        <Field Name="YourRef_PurchaseHeader">
+          <DataField>YourRef_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="SalesPurchPersonName">
+          <DataField>SalesPurchPersonName</DataField>
+        </Field>
+        <Field Name="No1_PurchaseHeader">
+          <DataField>No1_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="OrderDate_PurchaseHeader">
+          <DataField>OrderDate_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="CompanyAddress7">
+          <DataField>CompanyAddress7</DataField>
+        </Field>
+        <Field Name="CompanyAddress8">
+          <DataField>CompanyAddress8</DataField>
+        </Field>
+        <Field Name="BuyFromAddress8">
+          <DataField>BuyFromAddress8</DataField>
+        </Field>
+        <Field Name="ShipToAddress8">
+          <DataField>ShipToAddress8</DataField>
+        </Field>
+        <Field Name="ShipmentMethodDescription">
+          <DataField>ShipmentMethodDescription</DataField>
+        </Field>
+        <Field Name="Shipvia">
+          <DataField>Shipvia</DataField>
+        </Field>
+        <Field Name="ShippingAdvice">
+          <DataField>ShippingAdvice</DataField>
+        </Field>
+        <Field Name="PaymentTermsDescription">
+          <DataField>PaymentTermsDescription</DataField>
+        </Field>
+        <Field Name="CompanyInformationPhoneNo">
+          <DataField>CompanyInformationPhoneNo</DataField>
+        </Field>
+        <Field Name="CompanyInformationFaxNo">
+          <DataField>CompanyInformationFaxNo</DataField>
+        </Field>
+        <Field Name="CopyNo">
+          <DataField>CopyNo</DataField>
+        </Field>
+        <Field Name="VendTaxIdentificationType">
+          <DataField>VendTaxIdentificationType</DataField>
+        </Field>
+        <Field Name="ToCaption">
+          <DataField>ToCaption</DataField>
+        </Field>
+        <Field Name="ReceiveByCaption">
+          <DataField>ReceiveByCaption</DataField>
+        </Field>
+        <Field Name="VendorIDCaption">
+          <DataField>VendorIDCaption</DataField>
+        </Field>
+        <Field Name="ConfirmToCaption">
+          <DataField>ConfirmToCaption</DataField>
+        </Field>
+        <Field Name="BuyerCaption">
+          <DataField>BuyerCaption</DataField>
+        </Field>
+        <Field Name="ShipCaption">
+          <DataField>ShipCaption</DataField>
+        </Field>
+        <Field Name="ToCaption1">
+          <DataField>ToCaption1</DataField>
+        </Field>
+        <Field Name="PurchOrderCaption">
+          <DataField>PurchOrderCaption</DataField>
+        </Field>
+        <Field Name="PurchOrderNumCaption">
+          <DataField>PurchOrderNumCaption</DataField>
+        </Field>
+        <Field Name="PurchOrderDateCaption">
+          <DataField>PurchOrderDateCaption</DataField>
+        </Field>
+        <Field Name="PageCaption">
+          <DataField>PageCaption</DataField>
+        </Field>
+        <Field Name="ShipViaCaption">
+          <DataField>ShipViaCaption</DataField>
+        </Field>
+        <Field Name="TermsCaption">
+          <DataField>TermsCaption</DataField>
+        </Field>
+        <Field Name="PhoneNoCaption">
+          <DataField>PhoneNoCaption</DataField>
+        </Field>
+        <Field Name="TaxIdentTypeCaption">
+          <DataField>TaxIdentTypeCaption</DataField>
+        </Field>
+        <Field Name="VendorOrderNo_Lbl">
+          <DataField>VendorOrderNo_Lbl</DataField>
+        </Field>
+        <Field Name="VendorInvoiceNo_Lbl">
+          <DataField>VendorInvoiceNo_Lbl</DataField>
+        </Field>
+        <Field Name="VendorOrderNo">
+          <DataField>VendorOrderNo</DataField>
+        </Field>
+        <Field Name="VendorInvoiceNo">
+          <DataField>VendorInvoiceNo</DataField>
+        </Field>
+        <Field Name="qualityclause">
+          <DataField>qualityclause</DataField>
+        </Field>
+        <Field Name="AmountExclInvDisc">
+          <DataField>AmountExclInvDisc</DataField>
+        </Field>
+        <Field Name="AmountExclInvDiscFormat">
+          <DataField>AmountExclInvDiscFormat</DataField>
+        </Field>
+        <Field Name="ItemNumberToPrint">
+          <DataField>ItemNumberToPrint</DataField>
+        </Field>
+        <Field Name="UnitofMeasure_PurchaseLine">
+          <DataField>UnitofMeasure_PurchaseLine</DataField>
+        </Field>
+        <Field Name="Quantity_PurchaseLine">
+          <DataField>Quantity_PurchaseLine</DataField>
+        </Field>
+        <Field Name="Quantity_PurchaseLineFormat">
+          <DataField>Quantity_PurchaseLineFormat</DataField>
+        </Field>
+        <Field Name="UnitPriceToPrint">
+          <DataField>UnitPriceToPrint</DataField>
+        </Field>
+        <Field Name="UnitPriceToPrintFormat">
+          <DataField>UnitPriceToPrintFormat</DataField>
+        </Field>
+        <Field Name="Description_PurchaseLine">
+          <DataField>Description_PurchaseLine</DataField>
+        </Field>
+        <Field Name="PrintFooter">
+          <DataField>PrintFooter</DataField>
+        </Field>
+        <Field Name="InvDiscountAmt_PurchaseLine">
+          <DataField>InvDiscountAmt_PurchaseLine</DataField>
+        </Field>
+        <Field Name="InvDiscountAmt_PurchaseLineFormat">
+          <DataField>InvDiscountAmt_PurchaseLineFormat</DataField>
+        </Field>
+        <Field Name="TaxAmount">
+          <DataField>TaxAmount</DataField>
+        </Field>
+        <Field Name="TaxAmountFormat">
+          <DataField>TaxAmountFormat</DataField>
+        </Field>
+        <Field Name="LineAmtTaxAmtInvDiscountAmt">
+          <DataField>LineAmtTaxAmtInvDiscountAmt</DataField>
+        </Field>
+        <Field Name="LineAmtTaxAmtInvDiscountAmtFormat">
+          <DataField>LineAmtTaxAmtInvDiscountAmtFormat</DataField>
+        </Field>
+        <Field Name="TotalTaxLabel">
+          <DataField>TotalTaxLabel</DataField>
+        </Field>
+        <Field Name="BreakdownTitle">
+          <DataField>BreakdownTitle</DataField>
+        </Field>
+        <Field Name="BreakdownLabel1">
+          <DataField>BreakdownLabel1</DataField>
+        </Field>
+        <Field Name="BreakdownAmt1">
+          <DataField>BreakdownAmt1</DataField>
+        </Field>
+        <Field Name="BreakdownAmt1Format">
+          <DataField>BreakdownAmt1Format</DataField>
+        </Field>
+        <Field Name="BreakdownLabel2">
+          <DataField>BreakdownLabel2</DataField>
+        </Field>
+        <Field Name="BreakdownAmt2">
+          <DataField>BreakdownAmt2</DataField>
+        </Field>
+        <Field Name="BreakdownAmt2Format">
+          <DataField>BreakdownAmt2Format</DataField>
+        </Field>
+        <Field Name="BreakdownLabel3">
+          <DataField>BreakdownLabel3</DataField>
+        </Field>
+        <Field Name="BreakdownAmt3">
+          <DataField>BreakdownAmt3</DataField>
+        </Field>
+        <Field Name="BreakdownAmt3Format">
+          <DataField>BreakdownAmt3Format</DataField>
+        </Field>
+        <Field Name="BreakdownAmt4">
+          <DataField>BreakdownAmt4</DataField>
+        </Field>
+        <Field Name="BreakdownAmt4Format">
+          <DataField>BreakdownAmt4Format</DataField>
+        </Field>
+        <Field Name="BreakdownLabel4">
+          <DataField>BreakdownLabel4</DataField>
+        </Field>
+        <Field Name="DocumentNo_PurchaseLine">
+          <DataField>DocumentNo_PurchaseLine</DataField>
+        </Field>
+        <Field Name="ItemNoCaption">
+          <DataField>ItemNoCaption</DataField>
+        </Field>
+        <Field Name="UnitCaption">
+          <DataField>UnitCaption</DataField>
+        </Field>
+        <Field Name="DescriptionCaption">
+          <DataField>DescriptionCaption</DataField>
+        </Field>
+        <Field Name="QuantityCaption">
+          <DataField>QuantityCaption</DataField>
+        </Field>
+        <Field Name="UnitPriceCaption">
+          <DataField>UnitPriceCaption</DataField>
+        </Field>
+        <Field Name="TotalPriceCaption">
+          <DataField>TotalPriceCaption</DataField>
+        </Field>
+        <Field Name="SubtotalCaption">
+          <DataField>SubtotalCaption</DataField>
+        </Field>
+        <Field Name="InvDiscCaption">
+          <DataField>InvDiscCaption</DataField>
+        </Field>
+        <Field Name="TotalCaption">
+          <DataField>TotalCaption</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

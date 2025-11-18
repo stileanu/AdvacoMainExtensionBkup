@@ -1,0 +1,26 @@
+{
+  "id": "415f2a15-4737-4a86-a9b2-76ef24a8dd23",
+  "name": "AdvacoExt",
+  "publisher": "Intelice Solutions, Inc.",
+  "version": "1.0.0.118",
+  "brief": "",
+  "description": "Advaco Customization with Work Orders ",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "./logo/logo.jpg",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "18.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 62200
+    }
+  ],
+  "contextSensitiveHelpUrl": "https://docs.microsoft.com/en-us/dynamics365/business-central/",
+  "showMyCode": true,
+  "runtime": "7.2"
+}

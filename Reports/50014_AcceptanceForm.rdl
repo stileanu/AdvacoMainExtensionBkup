@@ -1,0 +1,3673 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+      <rd:DataSourceID>7c3bd49c-5300-449a-8691-d12a59acd035</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Tablix Name="Table1">
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn>
+                  <Width>8.17133cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>4.82067cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>2.63467cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>4.37916cm</Width>
+                </TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <TablixRow>
+                  <Height>2.68918cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Image Name="CompanyInformation_Picture">
+                          <Source>Database</Source>
+                          <Value>=Fields!CompanyInformation_Picture.Value</Value>
+                          <MIMEType>image/bmp</MIMEType>
+                          <Sizing>FitProportional</Sizing>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>150pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Image>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.70452cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="ACCEPTANCE_FORM_">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!ACCEPTANCE_FORM_.Value</Value>
+                                  <Style>
+                                    <FontSize>13pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>0.8195cm</PaddingLeft>
+                            <PaddingRight>0.228cm</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.5cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Intro01">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Intro01.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.5cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Intro02">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Intro02.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.49285cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox112">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox3">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox3</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>0.8195cm</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox113">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox114">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CUSTOMER_Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!CUSTOMER_Caption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Work_Order_Detail_Attention">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Work_Order_Detail_Attention.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox118">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Work_Order_Detail__Ship_To_Name_">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Work_Order_Detail__Ship_To_Name_.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox121">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Work_Order_Detail__Ship_To_Address_1_">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Work_Order_Detail__Ship_To_Address_1_.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox124">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="ShipToAd2">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!ShipToAd2.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox127">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="ShipTo">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!ShipTo.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.473cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox290">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox290</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>0.8195cm</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox291">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox291</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>0.8195cm</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox292">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox292</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox293">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox293</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CUSTOMER_PURCHASE_ORDER_Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!CUSTOMER_PURCHASE_ORDER_Caption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PO">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!PO.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.42352cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox7">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox7</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox133">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox134">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox135">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox136">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="If_credit_card__print_name_exactly_as_it_appears_on_cardCaption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!If_credit_card__print_name_exactly_as_it_appears_on_cardCaption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox139">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Name_____________________________________________">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Name_____________________________________________.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.48702cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox142">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox9">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox9</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox211">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox296">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox296</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="SERVICE_TO_BE_PERFORMED_Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!SERVICE_TO_BE_PERFORMED_Caption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Rebuild______Description______Model______Model_No________">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Rebuild______Description______Model______Model_No________.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox148">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Serial_Number______Serial_No____________Oil_Type_____Prep_">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Serial_Number______Serial_No____________Oil_Type_____Prep_.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox151">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="to_ADVACO__S_internal_test_specifications___">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!to_ADVACO__S_internal_test_specifications___.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox154">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Remanufactured_parts_are_utilized_when_">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Remanufactured_parts_are_utilized_when_.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox157">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="possible_to_maximize_cost_savings__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!possible_to_maximize_cost_savings__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.44468cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox11">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox11</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox160">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox228">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox302">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox302</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.61402cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TAX_STATUS_Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!TAX_STATUS_Caption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PLEASE_VERIFY_TAX_STATUS_INFORMATION_">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!PLEASE_VERIFY_TAX_STATUS_INFORMATION_.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox166">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Check_one_of_the_following_for_the_repaired_property__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Check_one_of_the_following_for_the_repaired_property__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox169">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Taxable__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Taxable__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox1322">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox1322</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>0.228cm</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox1312">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox1312</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>0.228cm</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox172">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Tax_exempt___Resale_as_tangible_personal_property__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Tax_exempt___Resale_as_tangible_personal_property__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox175">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Tax_exempt___Being_used_by_a_manufacturing__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Tax_exempt___Being_used_by_a_manufacturing__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox178">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="corporation_in_the_production_of_personal_tangible__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!corporation_in_the_production_of_personal_tangible__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox181">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="property___">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!property___.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox184">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Tax_exempt___State_Federal_Local_Government_">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Tax_exempt___State_Federal_Local_Government_.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox187">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="If_tax_exempt__please_supply_Sales___Use_Tax__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!If_tax_exempt__please_supply_Sales___Use_Tax__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox190">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Exempt___here___">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Exempt___here___.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TAXEXEMPT">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!TAXEXEMPT.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox1319">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox1319</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                            <PaddingLeft>0.228cm</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox494">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox494</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="and__a_copy_of_your_certificate_for_our_files__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!and__a_copy_of_your_certificate_for_our_files__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.5cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox196">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox1484">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox1484</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="ADVACO_REFERENCE_NUMBER_Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!ADVACO_REFERENCE_NUMBER_Caption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Work_Order_Detail__Work_Order_No__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Work_Order_Detail__Work_Order_No__.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="AdditionalText2">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Left(Fields!AdditionalText.Value,29)</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style />
+                        </Textbox>
+                        <ColSpan>2</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.485cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="REBUILD_PRICE_Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!REBUILD_PRICE_Caption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="RebuildPrice">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!RebuildPrice.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                    <Format>=Fields!RebuildPriceFormat.Value</Format>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="AdditionalText">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=MID(Fields!AdditionalText.Value,30,29)</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style />
+                        </Textbox>
+                        <ColSpan>2</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="DATE_QUOTED_Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!DATE_QUOTED_Caption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TODAY">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!TODAY.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                    <Format>d</Format>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="AdditionalText3">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=MID(Fields!AdditionalText.Value,59,29)</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style />
+                        </Textbox>
+                        <ColSpan>2</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.5cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="ACCEPTANCE_DATE_Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!ACCEPTANCE_DATE_Caption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox517">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox517</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <BottomBorder>
+                              <Color>Black</Color>
+                              <Style>Solid</Style>
+                              <Width>1pt</Width>
+                            </BottomBorder>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1104">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1105">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.5cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PREFERRED_COMMON_CARRIER_Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!PREFERRED_COMMON_CARRIER_Caption.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="AgentName__________Method">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!AgentName__________Method.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>2</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox521">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox521</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.5cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1108">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Work_Order_Detail__Shipping_Charge_">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Work_Order_Detail__Shipping_Charge_.Value</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>2</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox523">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox523</rd:DefaultName>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.95cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="This_price_is_valid_for_30_days_from_the_date_quoted__Approval_after_30_days_may_result_in_a_price_increase__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!This_price_is_valid_for_30_days_from_the_date_quoted__Approval_after_30_days_may_result_in_a_price_increase__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="ADVACO_is_hereby_authorized_to_proceed_with_the_repair_of_the_referenced_item_at_the_price_quoted_above__">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!ADVACO_is_hereby_authorized_to_proceed_with_the_repair_of_the_referenced_item_at_the_price_quoted_above__.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.5cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PayTerms">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!PayTerms.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1117">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1118">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1119">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Past_due_invoices_will_be_subject_to_a_finance_charge_of_1_5__per_month__periodic_rate___Annual_percentage_">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Past_due_invoices_will_be_subject_to_a_finance_charge_of_1_5__per_month__periodic_rate___Annual_percentage_.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="rate_of_18___">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!rate_of_18___.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1123">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1124">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1125">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PRINT_NAME_________________________________________________________________________________________________________________Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>PRINT NAME: ______________________________</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>3</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1128">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="CUSTOMER_SIGNATURE___________________________________________________________________________________________________Caption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>CUSTOMER SIGNATURE: ____________________</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Bottom</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>2</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1130">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TextBox1131">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="V1215_BUSINESS_PARKWAY_NORTH___WESTMINSTER___MARYLAND__21157____410__876_8200______800__272_2525______">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!V1215_BUSINESS_PARKWAY_NORTH___WESTMINSTER___MARYLAND__21157____410__876_8200______800__272_2525______.Value</Value>
+                                  <Style>
+                                    <FontSize>11pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Our_Customer_Is_Our_MOST_Important_Asset___">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Our_Customer_Is_Our_MOST_Important_Asset___.Value</Value>
+                                  <Style>
+                                    <FontStyle>Italic</FontStyle>
+                                    <FontSize>11pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Document_Control_CenterCapLbl">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Document # FM0043, Revision 04, Effective 4/30/14, Minimum Retention: 36 Months, Storage Location: Document Control Center</Value>
+                                  <Style>
+                                    <FontSize>7pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.475cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="All_Quotations_and_Orders_subject_to_ADVACO_s_standard_Terms_and_Conditions_as_listed_on_www_advaco_comCaption">
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>All Quotations and Orders subject to ADVACO's standard Terms and Conditions as listed on www.advaco.com</Value>
+                                  <Style>
+                                    <FontSize>7pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <Style>
+                            <VerticalAlign>Middle</VerticalAlign>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember>
+                  <Group Name="Table1_Details_Group">
+                    <DataElementName>Detail</DataElementName>
+                  </Group>
+                  <TablixMembers>
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                    <TablixMember />
+                  </TablixMembers>
+                  <DataElementName>Detail_Collection</DataElementName>
+                  <DataElementOutput>Output</DataElementOutput>
+                  <KeepTogether>true</KeepTogether>
+                </TablixMember>
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <DataSetName>DataSet_Result</DataSetName>
+            <Top>0cm</Top>
+            <Height>27.41379cm</Height>
+            <Width>20.00583cm</Width>
+            <Style />
+          </Tablix>
+        </ReportItems>
+        <Height>10.79283in</Height>
+        <Style />
+      </Body>
+      <Width>7.87631in</Width>
+      <Page>
+        <LeftMargin>0.19685in</LeftMargin>
+        <RightMargin>0.19685in</RightMargin>
+        <BottomMargin>0.19685in</BottomMargin>
+        <Style>
+          <BackgroundImage>
+            <Source>Embedded</Source>
+            <Value>Watermark_AcceptanceForm71024_1</Value>
+            <MIMEType>image/jpeg</MIMEType>
+          </BackgroundImage>
+        </Style>
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <EmbeddedImages>
+    <EmbeddedImage Name="Watermark_AcceptanceForm71024_1">
+      <MIMEType>image/jpeg</MIMEType>
+      <ImageData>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
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9HZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9LZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZ
+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9HZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9LZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9HZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9LZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9HZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9LZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9PZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9TZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9XZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9bZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9fZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/9DZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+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
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//19mAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//0NmAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//0dmAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//0tmAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//09mAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//1NmAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//1dmAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//1tmAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//2Q==</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>961a132e-3070-4afd-b24c-8fa6fd40d402</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="ACCEPTANCE_FORM_">
+          <DataField>ACCEPTANCE_FORM_</DataField>
+        </Field>
+        <Field Name="Rebuild______Description______Model______Model_No________">
+          <DataField>Rebuild______Description______Model______Model_No________</DataField>
+        </Field>
+        <Field Name="AgentName__________Method">
+          <DataField>AgentName__________Method</DataField>
+        </Field>
+        <Field Name="Work_Order_Detail__Work_Order_No__">
+          <DataField>Work_Order_Detail__Work_Order_No__</DataField>
+        </Field>
+        <Field Name="Intro01">
+          <DataField>Intro01</DataField>
+        </Field>
+        <Field Name="Intro02">
+          <DataField>Intro02</DataField>
+        </Field>
+        <Field Name="ADVACO_is_hereby_authorized_to_proceed_with_the_repair_of_the_referenced_item_at_the_price_quoted_above__">
+          <DataField>ADVACO_is_hereby_authorized_to_proceed_with_the_repair_of_the_referenced_item_at_the_price_quoted_above__</DataField>
+        </Field>
+        <Field Name="This_price_is_valid_for_30_days_from_the_date_quoted__Approval_after_30_days_may_result_in_a_price_increase__">
+          <DataField>This_price_is_valid_for_30_days_from_the_date_quoted__Approval_after_30_days_may_result_in_a_price_increase__</DataField>
+        </Field>
+        <Field Name="Past_due_invoices_will_be_subject_to_a_finance_charge_of_1_5__per_month__periodic_rate___Annual_percentage_">
+          <DataField>Past_due_invoices_will_be_subject_to_a_finance_charge_of_1_5__per_month__periodic_rate___Annual_percentage_</DataField>
+        </Field>
+        <Field Name="rate_of_18___">
+          <DataField>rate_of_18___</DataField>
+        </Field>
+        <Field Name="TODAY">
+          <DataField>TODAY</DataField>
+        </Field>
+        <Field Name="EmptyString">
+          <DataField>EmptyString</DataField>
+        </Field>
+        <Field Name="PLEASE_VERIFY_TAX_STATUS_INFORMATION_">
+          <DataField>PLEASE_VERIFY_TAX_STATUS_INFORMATION_</DataField>
+        </Field>
+        <Field Name="Check_one_of_the_following_for_the_repaired_property__">
+          <DataField>Check_one_of_the_following_for_the_repaired_property__</DataField>
+        </Field>
+        <Field Name="Taxable__">
+          <DataField>Taxable__</DataField>
+        </Field>
+        <Field Name="Tax_exempt___Resale_as_tangible_personal_property__">
+          <DataField>Tax_exempt___Resale_as_tangible_personal_property__</DataField>
+        </Field>
+        <Field Name="Tax_exempt___Being_used_by_a_manufacturing__">
+          <DataField>Tax_exempt___Being_used_by_a_manufacturing__</DataField>
+        </Field>
+        <Field Name="corporation_in_the_production_of_personal_tangible__">
+          <DataField>corporation_in_the_production_of_personal_tangible__</DataField>
+        </Field>
+        <Field Name="Tax_exempt___State_Federal_Local_Government_">
+          <DataField>Tax_exempt___State_Federal_Local_Government_</DataField>
+        </Field>
+        <Field Name="property___">
+          <DataField>property___</DataField>
+        </Field>
+        <Field Name="If_tax_exempt__please_supply_Sales___Use_Tax__">
+          <DataField>If_tax_exempt__please_supply_Sales___Use_Tax__</DataField>
+        </Field>
+        <Field Name="Exempt___here___">
+          <DataField>Exempt___here___</DataField>
+        </Field>
+        <Field Name="and__a_copy_of_your_certificate_for_our_files__">
+          <DataField>and__a_copy_of_your_certificate_for_our_files__</DataField>
+        </Field>
+        <Field Name="Serial_Number______Serial_No____________Oil_Type_____Prep_">
+          <DataField>Serial_Number______Serial_No____________Oil_Type_____Prep_</DataField>
+        </Field>
+        <Field Name="to_ADVACO__S_internal_test_specifications___">
+          <DataField>to_ADVACO__S_internal_test_specifications___</DataField>
+        </Field>
+        <Field Name="Remanufactured_parts_are_utilized_when_">
+          <DataField>Remanufactured_parts_are_utilized_when_</DataField>
+        </Field>
+        <Field Name="possible_to_maximize_cost_savings__">
+          <DataField>possible_to_maximize_cost_savings__</DataField>
+        </Field>
+        <Field Name="Work_Order_Detail_Attention">
+          <DataField>Work_Order_Detail_Attention</DataField>
+        </Field>
+        <Field Name="Work_Order_Detail__Ship_To_Name_">
+          <DataField>Work_Order_Detail__Ship_To_Name_</DataField>
+        </Field>
+        <Field Name="RebuildPrice">
+          <DataField>RebuildPrice</DataField>
+        </Field>
+        <Field Name="RebuildPriceFormat">
+          <DataField>RebuildPriceFormat</DataField>
+        </Field>
+        <Field Name="Work_Order_Detail__Ship_To_Address_1_">
+          <DataField>Work_Order_Detail__Ship_To_Address_1_</DataField>
+        </Field>
+        <Field Name="ShipToAd2">
+          <DataField>ShipToAd2</DataField>
+        </Field>
+        <Field Name="ShipTo">
+          <DataField>ShipTo</DataField>
+        </Field>
+        <Field Name="Work_Order_Detail__Shipping_Charge_">
+          <DataField>Work_Order_Detail__Shipping_Charge_</DataField>
+        </Field>
+        <Field Name="PO">
+          <DataField>PO</DataField>
+        </Field>
+        <Field Name="TAXEXEMPT">
+          <DataField>TAXEXEMPT</DataField>
+        </Field>
+        <Field Name="CompanyInformation_Picture">
+          <DataField>CompanyInformation_Picture</DataField>
+        </Field>
+        <Field Name="V1215_BUSINESS_PARKWAY_NORTH___WESTMINSTER___MARYLAND__21157____410__876_8200______800__272_2525______">
+          <DataField>V1215_BUSINESS_PARKWAY_NORTH___WESTMINSTER___MARYLAND__21157____410__876_8200______800__272_2525______</DataField>
+        </Field>
+        <Field Name="Our_Customer_Is_Our_MOST_Important_Asset___">
+          <DataField>Our_Customer_Is_Our_MOST_Important_Asset___</DataField>
+        </Field>
+        <Field Name="AdditionalText">
+          <DataField>AdditionalText</DataField>
+        </Field>
+        <Field Name="Name_____________________________________________">
+          <DataField>Name_____________________________________________</DataField>
+        </Field>
+        <Field Name="PayTerms">
+          <DataField>PayTerms</DataField>
+        </Field>
+        <Field Name="CUSTOMER_Caption">
+          <DataField>CUSTOMER_Caption</DataField>
+        </Field>
+        <Field Name="CUSTOMER_PURCHASE_ORDER_Caption">
+          <DataField>CUSTOMER_PURCHASE_ORDER_Caption</DataField>
+        </Field>
+        <Field Name="SERVICE_TO_BE_PERFORMED_Caption">
+          <DataField>SERVICE_TO_BE_PERFORMED_Caption</DataField>
+        </Field>
+        <Field Name="TAX_STATUS_Caption">
+          <DataField>TAX_STATUS_Caption</DataField>
+        </Field>
+        <Field Name="ADVACO_REFERENCE_NUMBER_Caption">
+          <DataField>ADVACO_REFERENCE_NUMBER_Caption</DataField>
+        </Field>
+        <Field Name="REBUILD_PRICE_Caption">
+          <DataField>REBUILD_PRICE_Caption</DataField>
+        </Field>
+        <Field Name="DATE_QUOTED_Caption">
+          <DataField>DATE_QUOTED_Caption</DataField>
+        </Field>
+        <Field Name="ACCEPTANCE_DATE_Caption">
+          <DataField>ACCEPTANCE_DATE_Caption</DataField>
+        </Field>
+        <Field Name="PREFERRED_COMMON_CARRIER_Caption">
+          <DataField>PREFERRED_COMMON_CARRIER_Caption</DataField>
+        </Field>
+        <Field Name="DataItem34">
+          <DataField>DataItem34</DataField>
+        </Field>
+        <Field Name="DataItem42">
+          <DataField>DataItem42</DataField>
+        </Field>
+        <Field Name="If_credit_card__print_name_exactly_as_it_appears_on_cardCaption">
+          <DataField>If_credit_card__print_name_exactly_as_it_appears_on_cardCaption</DataField>
+        </Field>
+        <Field Name="DataItem1100780001">
+          <DataField>DataItem1100780001</DataField>
+        </Field>
+        <Field Name="All_Quotations_and_Orders_subject_to_ADVACO_s_standard_Terms_and_Conditions_as_listed_on_www_advaco_comCaption">
+          <DataField>All_Quotations_and_Orders_subject_to_ADVACO_s_standard_Terms_and_Conditions_as_listed_on_www_advaco_comCaption</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

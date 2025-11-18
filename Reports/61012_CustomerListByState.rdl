@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompanyName">
+          <DataField>CompanyName</DataField>
+        </Field>
+        <Field Name="ReportTitle">
+          <DataField>ReportTitle</DataField>
+        </Field>
+        <Field Name="FilterDescription">
+          <DataField>FilterDescription</DataField>
+        </Field>
+        <Field Name="PrintDate">
+          <DataField>PrintDate</DataField>
+        </Field>
+        <Field Name="UserId">
+          <DataField>UserId</DataField>
+        </Field>
+        <Field Name="TaxExemptFilter">
+          <DataField>TaxExemptFilter</DataField>
+        </Field>
+        <Field Name="ShowExpiredCerts">
+          <DataField>ShowExpiredCerts</DataField>
+        </Field>
+        <Field Name="IncludeZeroRevenue">
+          <DataField>IncludeZeroRevenue</DataField>
+        </Field>
+        <Field Name="StateCode">
+          <DataField>StateCode</DataField>
+        </Field>
+        <Field Name="StateName">
+          <DataField>StateName</DataField>
+        </Field>
+        <Field Name="StateCustomerCount">
+          <DataField>StateCustomerCount</DataField>
+        </Field>
+        <Field Name="StateTotalRevenue">
+          <DataField>StateTotalRevenue</DataField>
+        </Field>
+        <Field Name="StateTotalRevenueFormat">
+          <DataField>StateTotalRevenueFormat</DataField>
+        </Field>
+        <Field Name="StateAvgRevenue">
+          <DataField>StateAvgRevenue</DataField>
+        </Field>
+        <Field Name="StateAvgRevenueFormat">
+          <DataField>StateAvgRevenueFormat</DataField>
+        </Field>
+        <Field Name="StateTaxExemptCount">
+          <DataField>StateTaxExemptCount</DataField>
+        </Field>
+        <Field Name="CustomerNo">
+          <DataField>CustomerNo</DataField>
+        </Field>
+        <Field Name="CustomerName">
+          <DataField>CustomerName</DataField>
+        </Field>
+        <Field Name="CustomerAddress">
+          <DataField>CustomerAddress</DataField>
+        </Field>
+        <Field Name="CustomerAddress2">
+          <DataField>CustomerAddress2</DataField>
+        </Field>
+        <Field Name="CustomerCity">
+          <DataField>CustomerCity</DataField>
+        </Field>
+        <Field Name="CustomerCounty">
+          <DataField>CustomerCounty</DataField>
+        </Field>
+        <Field Name="CustomerPostCode">
+          <DataField>CustomerPostCode</DataField>
+        </Field>
+        <Field Name="CustomerCountryCode">
+          <DataField>CustomerCountryCode</DataField>
+        </Field>
+        <Field Name="CustomerPhone">
+          <DataField>CustomerPhone</DataField>
+        </Field>
+        <Field Name="CustomerFax">
+          <DataField>CustomerFax</DataField>
+        </Field>
+        <Field Name="CustomerEmail">
+          <DataField>CustomerEmail</DataField>
+        </Field>
+        <Field Name="CustomerWebsite">
+          <DataField>CustomerWebsite</DataField>
+        </Field>
+        <Field Name="CustomerContact">
+          <DataField>CustomerContact</DataField>
+        </Field>
+        <Field Name="CustomerSalesperson">
+          <DataField>CustomerSalesperson</DataField>
+        </Field>
+        <Field Name="CustomerRep">
+          <DataField>CustomerRep</DataField>
+        </Field>
+        <Field Name="CustomerPaymentTerms">
+          <DataField>CustomerPaymentTerms</DataField>
+        </Field>
+        <Field Name="CustomerCreditLimit">
+          <DataField>CustomerCreditLimit</DataField>
+        </Field>
+        <Field Name="CustomerCreditLimitFormat">
+          <DataField>CustomerCreditLimitFormat</DataField>
+        </Field>
+        <Field Name="CustomerBalance">
+          <DataField>CustomerBalance</DataField>
+        </Field>
+        <Field Name="CustomerBalanceFormat">
+          <DataField>CustomerBalanceFormat</DataField>
+        </Field>
+        <Field Name="CustomerTaxLiable">
+          <DataField>CustomerTaxLiable</DataField>
+        </Field>
+        <Field Name="CustomerTaxAreaCode">
+          <DataField>CustomerTaxAreaCode</DataField>
+        </Field>
+        <Field Name="CustomerBlocked">
+          <DataField>CustomerBlocked</DataField>
+        </Field>
+        <Field Name="CustomerSince">
+          <DataField>CustomerSince</DataField>
+        </Field>
+        <Field Name="CustomerLastDateModified">
+          <DataField>CustomerLastDateModified</DataField>
+        </Field>
+        <Field Name="CustomerRevenue">
+          <DataField>CustomerRevenue</DataField>
+        </Field>
+        <Field Name="CustomerRevenueFormat">
+          <DataField>CustomerRevenueFormat</DataField>
+        </Field>
+        <Field Name="CustomerRevenueExclTax">
+          <DataField>CustomerRevenueExclTax</DataField>
+        </Field>
+        <Field Name="CustomerRevenueExclTaxFormat">
+          <DataField>CustomerRevenueExclTaxFormat</DataField>
+        </Field>
+        <Field Name="CustomerTaxAmount">
+          <DataField>CustomerTaxAmount</DataField>
+        </Field>
+        <Field Name="CustomerTaxAmountFormat">
+          <DataField>CustomerTaxAmountFormat</DataField>
+        </Field>
+        <Field Name="CustomerInvoiceCount">
+          <DataField>CustomerInvoiceCount</DataField>
+        </Field>
+        <Field Name="CustomerLastInvoiceDate">
+          <DataField>CustomerLastInvoiceDate</DataField>
+        </Field>
+        <Field Name="CustomerFirstInvoiceDate">
+          <DataField>CustomerFirstInvoiceDate</DataField>
+        </Field>
+        <Field Name="CustomerAvgDaysToPay">
+          <DataField>CustomerAvgDaysToPay</DataField>
+        </Field>
+        <Field Name="CustomerAvgDaysToPayFormat">
+          <DataField>CustomerAvgDaysToPayFormat</DataField>
+        </Field>
+        <Field Name="HasTaxExemptCert">
+          <DataField>HasTaxExemptCert</DataField>
+        </Field>
+        <Field Name="TaxExemptCertCount">
+          <DataField>TaxExemptCertCount</DataField>
+        </Field>
+        <Field Name="TaxExemptCertNo">
+          <DataField>TaxExemptCertNo</DataField>
+        </Field>
+        <Field Name="TaxExemptStatus">
+          <DataField>TaxExemptStatus</DataField>
+        </Field>
+        <Field Name="TaxExemptExpiration">
+          <DataField>TaxExemptExpiration</DataField>
+        </Field>
+        <Field Name="TaxExemptType">
+          <DataField>TaxExemptType</DataField>
+        </Field>
+        <Field Name="TaxExemptAuthority">
+          <DataField>TaxExemptAuthority</DataField>
+        </Field>
+        <Field Name="ShipToTaxExemptCount">
+          <DataField>ShipToTaxExemptCount</DataField>
+        </Field>
+        <Field Name="ShipToTaxExemptStates">
+          <DataField>ShipToTaxExemptStates</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

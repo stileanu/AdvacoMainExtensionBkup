@@ -1,0 +1,9 @@
+# folders
+.alpackages/
+.snapshots/
+.vscode/.alcache/
+.vscode/.altemplates/
+AppVersions/
+
+#files with .app extension
+*.app
